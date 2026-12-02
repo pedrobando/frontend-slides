@@ -133,12 +133,46 @@ for f in sorted(glob.glob(os.path.join(HERE, 'fl_es', 'script_*.json'))):
         SCRIPT[e['id']] = e['script']
 
 
+BOOK = json.load(open(os.path.join(HERE, 'fl_es', 'booklet_pages.json'), encoding='utf-8'))
+_LAST = {'day': None, 'ref': None}
+
+
+def booklet_refs(s):
+    """[(section, page)] from the English workbook field, in the order named."""
+    w = EN[s['id']]['workbook']
+    refs = []
+    for m in re.finditer(r'(Opening|Open the Mind|Identity|Personal brand|Seguimiento|Social media|El motor|Buyers|Listings|Recap)\s*p\.\s?(\d+)', w):
+        refs.append((m.group(1), int(m.group(2))))
+    return refs
+
+
+def booklet_head(s):
+    """Where the room is in the printed booklet: 'Open the Mind · p.6 de 16 · Exercise · ...'."""
+    if _LAST['day'] != s['day']:
+        _LAST.update(day=s['day'], ref=None)
+    refs = booklet_refs(s)
+    w = EN[s['id']]['workbook']
+    if not refs and re.search(r'Day 2 cover', w):
+        _LAST['ref'] = 'la portada del Día 2'
+        return 'Libro: portada del Día 2 (From knowing to doing)'
+    m = re.search(r'Section cover (\d+)\s*\(([^)]*)\)', w)
+    if not refs and m:
+        _LAST['ref'] = f'la portada de {m.group(2)}'
+        return f'Libro: portada de sección {m.group(1)} · {m.group(2)}'
+    if not refs:
+        return f"Libro: siguen en {_LAST['ref']}" if _LAST['ref'] else 'Libro: cerrado'
+    out = []
+    for sec, page in refs:
+        b = BOOK.get(f'{sec}|{page}')
+        out.append(f"{sec} · p.{page} de {b['total']} · {b['title']}" if b else f'{sec} · p.{page}')
+    _LAST['ref'] = f'{refs[-1][0]} p.{refs[-1][1]}'
+    return 'Libro: ' + ' + '.join(out)
+
+
 def notes_for(s, extra_cues=()):
-    """One small header cue, then the word-for-word script (cues in it start with '> ')."""
+    """Booklet page and time on top, then the word-for-word script (cues in it start with '> ')."""
     mins = s['minutes']
-    head = f"{s['id']} · {int(mins) if mins == int(mins) else mins} min"
-    if s['workbook'] and s['workbook'].lower() != 'none':
-        head += f" · Libro: {s['workbook']}"
+    head = f"{booklet_head(s)} · {int(mins) if mins == int(mins) else mins} min"
     if s['id'] in SCRIPT:
         cues = [c for c in extra_cues if 'slot' not in c]
         return '\n'.join([f'> {head}'] + [f'> {c}' for c in cues]) + '\n\n' + SCRIPT[s['id']].replace('---', '-')
@@ -149,7 +183,7 @@ def notes_for(s, extra_cues=()):
 
 
 def foot(s):
-    return f'<div class="foot"><span>Retiro de Agentes 2027 · Paso a paso.</span><span>{esc(s["blockTitle"])} · {s["id"]}</span></div>'
+    return f'<div class="foot"><span>Retiro de Agentes 2027 · Paso a paso.</span><span>{esc(s["blockTitle"])}</span></div>'
 
 
 def sample_tag():
@@ -319,7 +353,7 @@ def r_mc(s, mc, k):
         for i, o in enumerate(mc['o']))
     letters = "ABCD"[:len(mc["o"])]
     hands = ' '.join(f'¿Quién dice {x}?' for x in letters)
-    notes = (f'> {sid} · Pregunta rápida · Respuesta: {"ABCD"[mc["a"]]}\n\n'
+    notes = (f'> Pregunta rápida · Libro: siguen en {_LAST["ref"] or "cerrado"} · Respuesta: {"ABCD"[mc["a"]]}\n\n'
              f'Pregunta rápida. {mc["q"]}\n\n'
              + '\n'.join(f'{x}: {o.strip(chr(34))}.' if not o.endswith(('.', '?', '!', '"')) else f'{x}: {o.strip(chr(34))}' for x, o in zip(letters, mc['o']))
              + f'\n\nManos arriba. {hands}\n\n> Cuenta las manos. Clic para revelar.\n\n'
@@ -483,19 +517,8 @@ DAYS = {
 
 
 def renumber(out):
-    """Swap outline ids (D1-25, D1-25Q) for the slide's real position, the same number the presenter counter shows."""
-    parts = re.split(r'(<section class="slide)', out)
-    total = len(parts[1::2])
-    res, n = [parts[0]], 0
-    for i in range(1, len(parts), 2):
-        n += 1
-        sec = parts[i + 1]
-        sec = re.sub(r'(data-notes="&gt; |data-notes="> )D[12]-\d+Q?\d* · (?:Pregunta rápida · )?',
-                     lambda m: f'{m.group(1)}Diapositiva {n} de {total} · ' + ('Pregunta rápida · ' if 'Pregunta' in m.group(0) else ''), sec, count=1)
-        sec = re.sub(r'(data-notes="(?:&gt;|>) )(?!Diapositiva)', lambda m: f'{m.group(1)}Diapositiva {n} de {total} · ', sec, count=1)
-        sec = re.sub(r'(<div class="foot"><span>[^<]*</span><span>[^<]*?) · D[12]-\d+</span>', rf'\1 · {n}</span>', sec, count=1)
-        res += [parts[i], sec]
-    return ''.join(res)
+    """Drop outline ids (D1-25) from footers; the booklet page is the reference now."""
+    return re.sub(r'(<div class="foot"><span>[^<]*</span><span>[^<]*?) · D[12]-\d+</span>', r'\1</span>', out)
 
 
 def build(day):

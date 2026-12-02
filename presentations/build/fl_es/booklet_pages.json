@@ -1,0 +1,470 @@
+{
+ "Opening|1": {
+  "total": 16,
+  "title": "Cover"
+ },
+ "Opening|2": {
+  "total": 16,
+  "title": "Before We Start · Two days. Four agreements."
+ },
+ "Opening|3": {
+  "total": 16,
+  "title": "Contents · Two days. One plan."
+ },
+ "Opening|4": {
+  "total": 16,
+  "title": "Day 01 · Open the mind"
+ },
+ "Opening|5": {
+  "total": 16,
+  "title": "Lesson 1 of 5 · The snowflake mindset"
+ },
+ "Opening|6": {
+  "total": 16,
+  "title": "Exercise · Listen for the moment it clicks"
+ },
+ "Opening|7": {
+  "total": 16,
+  "title": "Lesson 2 of 5 · 2026 built it, 2027 runs it"
+ },
+ "Opening|8": {
+  "total": 16,
+  "title": "Exercise · Name what you built. Then count your F and R."
+ },
+ "Opening|9": {
+  "total": 16,
+  "title": "Lesson 3 of 5 · Look back"
+ },
+ "Opening|10": {
+  "total": 16,
+  "title": "Exercise · Score 2026"
+ },
+ "Opening|11": {
+  "total": 16,
+  "title": "Exercise · Follow the money back to its source"
+ },
+ "Opening|12": {
+  "total": 16,
+  "title": "Lesson 4 of 5 · Your number and your plan"
+ },
+ "Opening|13": {
+  "total": 16,
+  "title": "Exercise · Pick the number. Then build the receipt."
+ },
+ "Opening|14": {
+  "total": 16,
+  "title": "Exercise · Run the ladder. Put 2027 on one line."
+ },
+ "Opening|15": {
+  "total": 16,
+  "title": "Lesson 5 of 5 · Your rhythm"
+ },
+ "Opening|16": {
+  "total": 16,
+  "title": "Lesson 5 of 5 · Your rhythm"
+ },
+ "Open the Mind|1": {
+  "total": 16,
+  "title": "Cover"
+ },
+ "Open the Mind|2": {
+  "total": 16,
+  "title": "Before We Start · Two days. Four agreements."
+ },
+ "Open the Mind|3": {
+  "total": 16,
+  "title": "Contents · Two days. One plan."
+ },
+ "Open the Mind|4": {
+  "total": 16,
+  "title": "Day 01 · Open the mind"
+ },
+ "Open the Mind|5": {
+  "total": 16,
+  "title": "Lesson 1 of 5 · The snowflake mindset"
+ },
+ "Open the Mind|6": {
+  "total": 16,
+  "title": "Exercise · Listen for the moment it clicks"
+ },
+ "Open the Mind|7": {
+  "total": 16,
+  "title": "Lesson 2 of 5 · 2026 built it, 2027 runs it"
+ },
+ "Open the Mind|8": {
+  "total": 16,
+  "title": "Exercise · Name what you built. Then count your F and R."
+ },
+ "Open the Mind|9": {
+  "total": 16,
+  "title": "Lesson 3 of 5 · Look back"
+ },
+ "Open the Mind|10": {
+  "total": 16,
+  "title": "Exercise · Score 2026"
+ },
+ "Open the Mind|11": {
+  "total": 16,
+  "title": "Exercise · Follow the money back to its source"
+ },
+ "Open the Mind|12": {
+  "total": 16,
+  "title": "Lesson 4 of 5 · Your number and your plan"
+ },
+ "Open the Mind|13": {
+  "total": 16,
+  "title": "Exercise · Pick the number. Then build the receipt."
+ },
+ "Open the Mind|14": {
+  "total": 16,
+  "title": "Exercise · Run the ladder. Put 2027 on one line."
+ },
+ "Open the Mind|15": {
+  "total": 16,
+  "title": "Lesson 5 of 5 · Your rhythm"
+ },
+ "Open the Mind|16": {
+  "total": 16,
+  "title": "Lesson 5 of 5 · Your rhythm"
+ },
+ "Identity|1": {
+  "total": 12,
+  "title": "Before The Brand · The number needs a person."
+ },
+ "Identity|2": {
+  "total": 12,
+  "title": "Exercise · Write who you are becoming"
+ },
+ "Identity|3": {
+  "total": 12,
+  "title": "Lesson 1 of 5 · Your story"
+ },
+ "Identity|4": {
+  "total": 12,
+  "title": "Exercise · Dig your five layers, then write one line"
+ },
+ "Identity|5": {
+  "total": 12,
+  "title": "Lesson 2 of 5 · Your sentence"
+ },
+ "Identity|6": {
+  "total": 12,
+  "title": "Exercise · Write your sentence, then test your grid"
+ },
+ "Identity|7": {
+  "total": 12,
+  "title": "Lesson 3 of 5 · Your storefront"
+ },
+ "Identity|8": {
+  "total": 12,
+  "title": "Exercise · Score a partner's profile, then fix yours"
+ },
+ "Identity|9": {
+  "total": 12,
+  "title": "Lesson 4 of 5 · What you post about"
+ },
+ "Identity|10": {
+  "total": 12,
+  "title": "Exercise · Turn one sale into a story, then pick your area"
+ },
+ "Identity|11": {
+  "total": 12,
+  "title": "Lesson 5 of 5 · Get known locally"
+ },
+ "Identity|12": {
+  "total": 12,
+  "title": "Exercise · Put partners and your spot on the calendar"
+ },
+ "Personal brand|1": {
+  "total": 12,
+  "title": "Before The Brand · The number needs a person."
+ },
+ "Personal brand|2": {
+  "total": 12,
+  "title": "Exercise · Write who you are becoming"
+ },
+ "Personal brand|3": {
+  "total": 12,
+  "title": "Lesson 1 of 5 · Your story"
+ },
+ "Personal brand|4": {
+  "total": 12,
+  "title": "Exercise · Dig your five layers, then write one line"
+ },
+ "Personal brand|5": {
+  "total": 12,
+  "title": "Lesson 2 of 5 · Your sentence"
+ },
+ "Personal brand|6": {
+  "total": 12,
+  "title": "Exercise · Write your sentence, then test your grid"
+ },
+ "Personal brand|7": {
+  "total": 12,
+  "title": "Lesson 3 of 5 · Your storefront"
+ },
+ "Personal brand|8": {
+  "total": 12,
+  "title": "Exercise · Score a partner's profile, then fix yours"
+ },
+ "Personal brand|9": {
+  "total": 12,
+  "title": "Lesson 4 of 5 · What you post about"
+ },
+ "Personal brand|10": {
+  "total": 12,
+  "title": "Exercise · Turn one sale into a story, then pick your area"
+ },
+ "Personal brand|11": {
+  "total": 12,
+  "title": "Lesson 5 of 5 · Get known locally"
+ },
+ "Personal brand|12": {
+  "total": 12,
+  "title": "Exercise · Put partners and your spot on the calendar"
+ },
+ "Seguimiento|1": {
+  "total": 11,
+  "title": "Lesson 1 of 5 · Your people"
+ },
+ "Seguimiento|2": {
+  "total": 11,
+  "title": "Exercise · Sort everyone once, then keep it sorted"
+ },
+ "Seguimiento|3": {
+  "total": 11,
+  "title": "Lesson 2 of 5 · Stages and rhythm"
+ },
+ "Seguimiento|4": {
+  "total": 11,
+  "title": "Exercise · They answered. File them the same minute."
+ },
+ "Seguimiento|5": {
+  "total": 11,
+  "title": "Lesson 3 of 5 · The first 7 days, then never stop"
+ },
+ "Seguimiento|6": {
+  "total": 11,
+  "title": "Exercise · Eight touches. Eight things to say."
+ },
+ "Seguimiento|7": {
+  "total": 11,
+  "title": "Lesson 4 of 5 · Always present"
+ },
+ "Seguimiento|8": {
+  "total": 11,
+  "title": "Exercise · Make the emails yours. Plan the year."
+ },
+ "Seguimiento|9": {
+  "total": 11,
+  "title": "Lesson 5 of 5 · Your day"
+ },
+ "Seguimiento|10": {
+  "total": 11,
+  "title": "Exercise · Find the leak. Fix one thing."
+ },
+ "Seguimiento|11": {
+  "total": 11,
+  "title": "Seguimiento On One Page · Every client pays for the next"
+ },
+ "Social media|1": {
+  "total": 10,
+  "title": "Lesson 1 of 5 · Earn the attention"
+ },
+ "Social media|2": {
+  "total": 10,
+  "title": "Exercise · Earn it, never hijack it. Then test every post."
+ },
+ "Social media|3": {
+  "total": 10,
+  "title": "Lesson 2 of 5 · What to make"
+ },
+ "Social media|4": {
+  "total": 10,
+  "title": "Lesson 2 of 5 · The format menu"
+ },
+ "Social media|5": {
+  "total": 10,
+  "title": "Lesson 3 of 5 · Hooks and video"
+ },
+ "Social media|6": {
+  "total": 10,
+  "title": "Exercise · Ten hooks, then score the best one"
+ },
+ "Social media|7": {
+  "total": 10,
+  "title": "Lesson 4 of 5 · Your week"
+ },
+ "Social media|8": {
+  "total": 10,
+  "title": "Exercise · Name your show and teach reKo your voice"
+ },
+ "Social media|9": {
+  "total": 10,
+  "title": "Lesson 5 of 5 · From follower to client"
+ },
+ "Social media|10": {
+  "total": 10,
+  "title": "Exercise · Climb the ladder. Score the steps, not the"
+ },
+ "El motor|1": {
+  "total": 9,
+  "title": "Lesson 1 of 4 · The machine"
+ },
+ "El motor|2": {
+  "total": 9,
+  "title": "Exercise · Check your kit. Set it up once."
+ },
+ "El motor|3": {
+  "total": 9,
+  "title": "Lesson 2 of 4 · Your client"
+ },
+ "El motor|4": {
+  "total": 9,
+  "title": "Exercise · Answer in their words. Q3 is your hook."
+ },
+ "El motor|5": {
+  "total": 9,
+  "title": "Lesson 3 of 4 · The ads"
+ },
+ "El motor|6": {
+  "total": 9,
+  "title": "Exercise · Audiences filter. Your words target."
+ },
+ "El motor|7": {
+  "total": 9,
+  "title": "Lesson 4 of 4 · Capture"
+ },
+ "El motor|8": {
+  "total": 9,
+  "title": "Exercise · Write your flow, then your seller offer"
+ },
+ "El motor|9": {
+  "total": 9,
+  "title": "Exercise · Appointments are the score."
+ },
+ "Buyers|1": {
+  "total": 12,
+  "title": "Lesson 1 of 5 · The path and the first call"
+ },
+ "Buyers|2": {
+  "total": 12,
+  "title": "The first call · Steps 1 to 3"
+ },
+ "Buyers|3": {
+  "total": 12,
+  "title": "The first call · Steps 4 to 6"
+ },
+ "Buyers|4": {
+  "total": 12,
+  "title": "Lesson 2 of 5 · Stalls and booking"
+ },
+ "Buyers|5": {
+  "total": 12,
+  "title": "Exercise · A practicar, in threes. Find what they didn't say."
+ },
+ "Buyers|6": {
+  "total": 12,
+  "title": "Lesson 3 of 5 · The zero to 45 meeting"
+ },
+ "Buyers|7": {
+  "total": 12,
+  "title": "The Agreement · The agreement in 90 seconds."
+ },
+ "Buyers|8": {
+  "total": 12,
+  "title": "Exercise · Role-play the agreement and every question"
+ },
+ "Buyers|9": {
+  "total": 12,
+  "title": "Lesson 4 of 5 · Showings"
+ },
+ "Buyers|10": {
+  "total": 12,
+  "title": "Exercise · Log the tour. What they don't like narrows the"
+ },
+ "Buyers|11": {
+  "total": 12,
+  "title": "Lesson 5 of 5 · Offer to keys"
+ },
+ "Buyers|12": {
+  "total": 12,
+  "title": "Under Contract, And Not Ready Yet · Forty-five days to keys."
+ },
+ "Listings|1": {
+  "total": 14,
+  "title": "Lesson 1 of 5 · Where sellers are"
+ },
+ "Listings|2": {
+  "total": 14,
+  "title": "Lesson 2 of 5 · Expireds"
+ },
+ "Listings|3": {
+  "total": 14,
+  "title": "The Expired Call · Ask the plan. Earn the meeting."
+ },
+ "Listings|4": {
+  "total": 14,
+  "title": "What They Say · Agree. Ask. Redirect."
+ },
+ "Listings|5": {
+  "total": 14,
+  "title": "Exercise · Plan the next ten days for one expired"
+ },
+ "Listings|6": {
+  "total": 14,
+  "title": "Lesson 3 of 5 · The call, the ladder, the prep"
+ },
+ "Listings|7": {
+  "total": 14,
+  "title": "Before You Drive, And The Tour · Three asks. Four"
+ },
+ "Listings|8": {
+  "total": 14,
+  "title": "Lesson 4 of 5 · At the table"
+ },
+ "Listings|9": {
+  "total": 14,
+  "title": "Pricing And The Walk-Away · Let them say the number first."
+ },
+ "Listings|10": {
+  "total": 14,
+  "title": "The Plan And The Promise · Presentation. Promotion. Price."
+ },
+ "Listings|11": {
+  "total": 14,
+  "title": "Lesson 5 of 5 · Signed to live"
+ },
+ "Listings|12": {
+  "total": 14,
+  "title": "The launch, and while it's live"
+ },
+ "Listings|13": {
+  "total": 14,
+  "title": "Exercise · The expired call. Live, in threes."
+ },
+ "Listings|14": {
+  "total": 14,
+  "title": "Exercise · Score it. One fix. Run it again."
+ },
+ "Recap|1": {
+  "total": 5,
+  "title": "Two Days On One Page · It's a business. It runs on four"
+ },
+ "Recap|2": {
+  "total": 5,
+  "title": "From Learning To Doing · Shade it. Fix the gap."
+ },
+ "Recap|3": {
+  "total": 5,
+  "title": "January To March · The year is won in the first 90"
+ },
+ "Recap|4": {
+  "total": 5,
+  "title": "Keep This Book On Your Desk · Stuck? Find the slice."
+ },
+ "Recap|5": {
+  "total": 5,
+  "title": "A note from your broker"
+ }
+}
