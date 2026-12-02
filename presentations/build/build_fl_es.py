@@ -127,18 +127,24 @@ def strip_meta(t):
     return t.strip()
 
 
+SCRIPT = {}
+for f in sorted(glob.glob(os.path.join(HERE, 'fl_es', 'script_*.json'))):
+    for e in json.load(open(f, encoding='utf-8')):
+        SCRIPT[e['id']] = e['script']
+
+
 def notes_for(s, extra_cues=()):
+    """One small header cue, then the word-for-word script (cues in it start with '> ')."""
     mins = s['minutes']
-    m = f"{int(mins) if mins == int(mins) else mins} min"
-    win = f" ({s['window']})" if s['window'] else ''
-    cues = [f"> {s['id']} · {raw_es(EN[s['id']]['rawType'])} · {m}{win}"]
-    cues += [f'> {c}' for c in extra_cues]
+    head = f"{s['id']} · {int(mins) if mins == int(mins) else mins} min"
+    if s['workbook'] and s['workbook'].lower() != 'none':
+        head += f" · Libro: {s['workbook']}"
+    if s['id'] in SCRIPT:
+        cues = [c for c in extra_cues if 'slot' not in c]
+        return '\n'.join([f'> {head}'] + [f'> {c}' for c in cues]) + '\n\n' + SCRIPT[s['id']].replace('---', '-')
+    cues = [f'> {head}'] + [f'> {c}' for c in extra_cues]
     if s['activity']:
         cues.append(f"> Actividad: {s['activity']}")
-    if s['workbook'] and s['workbook'].lower() != 'none':
-        cues.append(f"> Libro: {s['workbook']}")
-    if s['visual']:
-        cues.append(f"> Visual: {s['visual']}")
     return '\n'.join(cues) + '\n\n' + s['notes']
 
 
@@ -311,9 +317,13 @@ def r_mc(s, mc, k):
     opts = ''.join(
         f'<li class="opt{" ans" if i == mc["a"] else ""}"><b>{"ABCD"[i]}</b><span>{esc(o)}</span></li>'
         for i, o in enumerate(mc['o']))
-    notes = (f'> {sid} · Pregunta rápida · después de {s["id"]}\n> Léela en voz alta. Manos arriba para '
-             + ', '.join("ABCD"[:len(mc["o"])]) + '. Cuenta. Clic para revelar.\n> Respuesta: '
-             + "ABCD"[mc['a']] + '\n\n' + mc['why'])
+    letters = "ABCD"[:len(mc["o"])]
+    hands = ' '.join(f'¿Quién dice {x}?' for x in letters)
+    notes = (f'> {sid} · Pregunta rápida · Respuesta: {"ABCD"[mc["a"]]}\n\n'
+             f'Pregunta rápida. {mc["q"]}\n\n'
+             + '\n'.join(f'{x}: {o.strip(chr(34))}.' if not o.endswith(('.', '?', '!', '"')) else f'{x}: {o.strip(chr(34))}' for x, o in zip(letters, mc['o']))
+             + f'\n\nManos arriba. {hands}\n\n> Cuenta las manos. Clic para revelar.\n\n'
+             f'La respuesta es la {"ABCD"[mc["a"]]}. {mc["why"]}')
     inner = (f'<div class="frame mc"><div class="meta"><span class="tag">Manos arriba</span></div><div class="head">'
              f'{bd.eyebrow(s, s["blockTitle"] + " · Pregunta rápida")}<h2 class="reveal d1 mc-q">{esc(mc["q"])}</h2></div>'
              f'<div class="body"><ol class="opts n{len(mc["o"])} stagger">{opts}</ol>'

@@ -1,0 +1,398 @@
+[
+ {
+  "id": "D1-100",
+  "minutes": 2.0,
+  "onScreen": "¿Qué te envió un negocio que de verdad te gustó?",
+  "activity": "2 respuestas en voz alta.",
+  "workbook": "none",
+  "nextLesson": null,
+  "notes": "\"Piensa en algo que un negocio te envió y que te alegró recibir. Una tarjeta de tu dentista, un recordatorio de tu mecánico, un pie.\" Toma 2 respuestas. \"¿Qué lo hizo bueno? Era sobre ti, no sobre ellos.\""
+ },
+ {
+  "id": "D1-101",
+  "minutes": 3.0,
+  "onScreen": "Mercado · Cómo hacerlo · Hogar · Pueblo",
+  "activity": "",
+  "workbook": "Seguimiento p.7",
+  "nextLesson": null,
+  "notes": "\"4 emails al mes a todo el mundo. reThought los escribe, tú los haces tuyos en 10 minutos, Lofty los envía.\" Antes del retiro, confirma la fecha en que llegan los borradores cada mes y a quién llamar si uno está mal. \"Ahora lo importante: la gente que levanta la mano. Guardó una casa, pidió un valor, hizo clic 2 veces. Lofty te los marca en tu lista de la mañana. Llama sobre lo que hicieron, nunca 'vi que abriste mi email.'\""
+ },
+ {
+  "id": "D1-102",
+  "minutes": 5.0,
+  "onScreen": "Alerta de mano levantada. Llámala. 60 segundos cada uno.",
+  "activity": "Parejas, 2 rondas cada uno, 4 min.",
+  "workbook": "Seguimiento p.7",
+  "nextLesson": null,
+  "notes": "\"La pareja A es el cliente que acaba de guardar una casa en Lofty. La pareja B llama. Una pregunta, 2 opciones. Luego cambian, y la segunda ronda es en español.\" Usa las frases de la página 7 como punto de partida, no como un script para leer."
+ },
+ {
+  "id": "D1-103",
+  "minutes": 1.0,
+  "onScreen": "1 de cada 5 abre. 1 de cada 100 hace clic.",
+  "activity": "",
+  "workbook": "Seguimiento p.7",
+  "nextLesson": null,
+  "notes": "\"Ese es el resultado que debes esperar de los emails mensuales. ¿Te da menos que eso? Avísanos y arreglamos los subject lines. No necesitas que todo el mundo haga clic. Necesitas llamar al que lo hace.\""
+ },
+ {
+  "id": "D1-104",
+  "minutes": 8.0,
+  "onScreen": "Página 8. 12 meses. 12 toques. 6 minutos.",
+  "activity": "Individual 6 min, parejas intercambian 2 min.",
+  "workbook": "Seguimiento p.8",
+  "nextLesson": null,
+  "notes": "\"Tu área, tu día de follow up, tu frase personal. Después, un toque útil por mes y a quién le toca. Luego intercambia con tu pareja: cualquier mes que diga 'solo para saludarte' se reescribe. Lee cada uno como si fueras el cliente: ¿te alegraría recibirlo?\""
+ },
+ {
+  "id": "D1-105",
+  "minutes": 3.0,
+  "onScreen": "De arriba hacia abajo. Hasta llegar a 0.",
+  "activity": "",
+  "workbook": "Seguimiento p.9",
+  "nextLesson": null,
+  "notes": "\"1 hora de follow up y 1 hora de conversaciones nuevas cada día de trabajo, antes del email. El mismo orden: primero los clientes, después el inbox y las llamadas perdidas, después el plan, después lo extra. Un lead nuevo nunca espera detrás de uno viejo.\" Menciona la autoauditoría en el reporte de planificación del lunes: a cualquiera que lleve 5 días sin toque, se le toca ese mismo día."
+ },
+ {
+  "id": "D1-106",
+  "minutes": 2.0,
+  "onScreen": "8 de 10",
+  "activity": "",
+  "workbook": "Seguimiento p.9",
+  "nextLesson": null,
+  "notes": "\"De cada 10 citas que agendas, 8 deben darse de verdad. Agendada no es hecha. Un no-show es una cita para reagendar, no una pérdida.\" Pide que todo el salón diga junto la frase para reagendar en español una vez, de la página 9."
+ },
+ {
+  "id": "D1-107",
+  "minutes": 3.0,
+  "onScreen": "Busca el porcentaje más bajo.",
+  "activity": "",
+  "workbook": "Seguimiento p.10",
+  "nextLesson": null,
+  "notes": "\"Lo que se queda es esta fila dividida entre la fila de arriba. La fuga de este agente inventado está entre conversaciones y citas agendadas. El arreglo para esa fuga está en la tabla de la página 10: la primera llamada y 10 minutos de role play al día. Busca la tuya.\""
+ },
+ {
+  "id": "D1-108",
+  "minutes": 8.0,
+  "onScreen": "Página 10. Tu 2026. Busca la fuga. 6 minutos.",
+  "activity": "Individual 6 min, parejas 2 min.",
+  "workbook": "Seguimiento p.10",
+  "nextLesson": null,
+  "notes": "\"Saca tus números de 2026 de Lofty antes de que cierre el año. Haz la matemática. El porcentaje más bajo es tu proyecto del Q1.\" Agentes nuevos: \"¿No tienes números de 2026? Tu arreglo del Q1 es la rapidez: cada lead llamado en 5 minutos.\" Después tu pareja te lee tu matemática en voz alta."
+ },
+ {
+  "id": "D1-109",
+  "minutes": 3.0,
+  "onScreen": "Cada closing es el próximo lead.",
+  "activity": "",
+  "workbook": "Seguimiento p.11 (el mapa)",
+  "nextLesson": null,
+  "notes": "\"La página 11 es toda la sección en una página. Busca a cualquier persona ahí y sabes qué hacer después. 'Todavía no' significa el medio, no la basura. Y cerrado no es el final. Tus clientes pasados te mandan el próximo de vuelta arriba.\" Pregunta: \"¿En qué parte del mapa está la mayoría de tus contactos ahora mismo?\""
+ },
+ {
+  "id": "D1-110",
+  "minutes": 2.0,
+  "onScreen": "Tu arreglo del Q1, en una oración.",
+  "activity": "Parejas, 1 min.",
+  "workbook": "Seguimiento p.10 (mi único arreglo para el Q1)",
+  "nextLesson": null,
+  "notes": "\"Dile a tu pareja cuál es tu fuga más grande y el único arreglo para el Q1. Una oración.\"\n\nTransición: \"Antes de irnos, vamos a cerrar el día juntos.\""
+ },
+ {
+  "id": "D1-111",
+  "minutes": 5.0,
+  "onScreen": "¿Qué hiciste hoy por primera vez?",
+  "activity": "Ronda por mesa, 4 min.",
+  "workbook": "none",
+  "nextLesson": null,
+  "notes": "\"Den la vuelta en su mesa. Una oración cada uno: algo que hiciste hoy que nunca habías hecho. Armaste una escalera, enviaste los textos de reseñas, dijiste tu historia en voz alta.\" Luego pide a 2 mesas que compartan su favorito. Celebra."
+ },
+ {
+  "id": "D1-112",
+  "minutes": 6.0,
+  "onScreen": "Antes de irte: dilo, escribe una pregunta.",
+  "activity": "Parejas, 2 min.",
+  "workbook": "Identidad p.2, Seguimiento p.6, Redes sociales p.6 (adelanto)",
+  "nextLesson": null,
+  "notes": "\"2 cosas antes de salir de este salón. Una: dile a tu pareja tu apertura de primera llamada 3 veces, en voz alta. Dos: escribe en Redes sociales página 6 una pregunta real que te hizo un cliente este mes. Mañana por la mañana la convertimos en un video.\" Las parejas escuchan y exigen una pregunta real, no una inventada."
+ },
+ {
+  "id": "D1-113",
+  "minutes": 4.0,
+  "onScreen": "Hasta mañana. 8:00 en punto.",
+  "activity": "",
+  "workbook": "Portada del Día 2 (adelanto)",
+  "nextLesson": null,
+  "notes": "\"Hoy abriste tu mente y pusiste la meta. Mañana instalamos la máquina que la alcanza, empezando por tu teléfono. Descansa.\" Toma la foto grupal."
+ },
+ {
+  "id": "D2-01",
+  "minutes": 2.0,
+  "onScreen": "Día 2. Manos a la obra.",
+  "activity": "Individual, escuchar la grabación, 2 min.",
+  "workbook": "Portada del Día 2",
+  "nextLesson": null,
+  "notes": "\"Buenos días. Saquen los teléfonos, un audífono puesto. Pon tu grabación del 31 de diciembre, completa, ahora mismo.\" Espera a que el salón termine. \"Ayer fue saber. Hoy es hacer.\""
+ },
+ {
+  "id": "D2-02",
+  "minutes": 7.0,
+  "onScreen": "Ponte de pie. Enséñale la prueba a tu pareja.",
+  "activity": "Parejas, de pie, 5 min; 2 compartidas.",
+  "workbook": "Abre la mente p.15 a 16, Marca personal p.8 y 12",
+  "nextLesson": null,
+  "notes": "\"Enséñale a tu pareja una cosa que de verdad hiciste ayer en este salón: el bloque de lead gen que se repite en tu calendario, los textos de reseñas que enviaste, el texto a tu pareja, tu grabación. Pruebas, no promesas. Después léele la pregunta del cliente que escribiste en Redes sociales página 6.\" Pide a 2 parejas que compartan lo que hizo su pareja."
+ },
+ {
+  "id": "D2-03",
+  "minutes": 6.0,
+  "onScreen": "Teléfono → Ads → Buyers → Listings",
+  "activity": "Parejas, 1 min.",
+  "workbook": "Portada del Día 2",
+  "nextLesson": null,
+  "notes": "\"Ayer pusiste la meta. Hoy instalamos la máquina que la alcanza. Primero tu teléfono: redes sociales. Después El motor: los ads que te traen desconocidos. Después lo que le dices a un buyer y a un seller cuando ya están en el teléfono. Y al final de todo, abrimos las tarjetas que sellaste ayer.\" Pregunta a las parejas: \"¿Cuál de estas 4 necesitas más? Díselo a tu pareja.\" 1 minuto.\n\nTransición: \"Empezamos por la primera: la atención. Si nadie te ve, nada de lo demás pasa.\""
+ },
+ {
+  "id": "D2-04",
+  "minutes": 3.0,
+  "onScreen": "Instagram te borra esta noche. ¿A quién todavía puedes llamar?",
+  "activity": "Parejas, 1 min.",
+  "workbook": "Redes sociales p.1",
+  "nextLesson": null,
+  "notes": "\"Pasa. Hackeada, reportada, cerrada. Si te pasara esta noche, ¿a cuántos de tus followers podrías llamar de verdad mañana? Dile a tu pareja un número aproximado.\" Toma 2. \"Esa es la diferencia entre una audiencia y una base de datos.\""
+ },
+ {
+  "id": "D2-05",
+  "minutes": 2.0,
+  "onScreen": "Su app | Tu lista",
+  "activity": "",
+  "workbook": "Redes sociales p.1",
+  "nextLesson": null,
+  "notes": "\"Los followers son alquilados. La app decide quién te ve y puede cambiar las reglas mañana. Un nombre y un número en Lofty son tuyos, por años. Así que cada post tiene un solo trabajo: empezar una conversación que termine en Lofty.\""
+ },
+ {
+  "id": "D2-06",
+  "minutes": 2.0,
+  "onScreen": "Post → Comentario → Conversación → Lofty",
+  "activity": "",
+  "workbook": "Redes sociales p.1",
+  "nextLesson": null,
+  "notes": "\"Ese es todo el juego. Volvemos a los últimos 2 pasos antes del break.\""
+ },
+ {
+  "id": "D2-07",
+  "minutes": 4.0,
+  "onScreen": "Página 2. Una sola base. ¿Cuánto español?",
+  "activity": "Individual, 2 min.",
+  "workbook": "Redes sociales p.1 a 2",
+  "nextLesson": null,
+  "notes": "\"Un video, 3 lugares. Instagram es tu base. No necesitas TikTok ni LinkedIn a menos que te encanten. Y para nosotros, ser bilingüe importa: es la misma idea en 2 posts, no subtítulos. reKo hace el borrador en español, tú lo arreglas para que suene como tú, no como un traductor.\" Llenen la parte de abajo de la página 2: base, dónde lo repostean, idiomas, posts en español por semana."
+ },
+ {
+  "id": "D2-08",
+  "minutes": 3.0,
+  "onScreen": "El miedo trae views. La confianza trae clientes.",
+  "activity": "",
+  "workbook": "Redes sociales p.2",
+  "nextLesson": null,
+  "notes": "\"El feed premia la emoción más que la verdad. El miedo y la urgencia falsa traen views y pierden confianza. Nosotros nos ganamos la atención. Nunca la secuestramos.\" Pregunta: \"¿Cuál le creería tu abuela?\" Señala la tabla de la página 2."
+ },
+ {
+  "id": "D2-09",
+  "minutes": 5.0,
+  "onScreen": "Tu último post. 4 preguntas. Tu pareja juzga. 4 minutos.",
+  "activity": "Parejas, 2 min cada uno.",
+  "workbook": "Redes sociales p.2 (verifícalo)",
+  "nextLesson": null,
+  "notes": "\"Abre tu último post. Tu pareja lo mira y contesta las 4 preguntas de abajo en la página 2. Cualquier no significa reescribirlo o matarlo.\" Su primera semana de vuelta, pasan sus últimos 3 por la misma prueba."
+ },
+ {
+  "id": "D2-10",
+  "minutes": 3.0,
+  "onScreen": "Tema + Formato + Tensión",
+  "activity": "",
+  "workbook": "Redes sociales p.3",
+  "nextLesson": null,
+  "notes": "\"El tema dice de qué se trata. El formato dice cómo lo ven. La tensión les da una razón para quedarse hasta el final: un error, una sorpresa, un riesgo, un cambio. Si un post no funcionó, no cambies el tema. Cambia el formato.\" Todo lo que publicas usa números reales: tus ventas, tus páginas de Lofty."
+ },
+ {
+  "id": "D2-11",
+  "minutes": 3.0,
+  "onScreen": "El mismo tema aburrido. Reconstruido.",
+  "activity": "",
+  "workbook": "Redes sociales p.3",
+  "nextLesson": null,
+  "notes": "\"Cuotas de HOA, sin gracia. Añade mito más sorpresa y de repente la gente quiere saber cuándo escogerías uno. Fíjate en el segundo: un error más un costo. El mismo tema, otra puerta de entrada.\" Pregúntale al salón: \"¿Qué formato usé en cada uno?\""
+ },
+ {
+  "id": "D2-12",
+  "minutes": 9.0,
+  "onScreen": "Un tema que no funcionó. Formato nuevo. Tensión nueva. 6 minutos.",
+  "activity": "Parejas 6 min, 3 compartidas 3 min.",
+  "workbook": "Redes sociales p.3 a 4",
+  "nextLesson": null,
+  "notes": "\"Escoge un post que no te dio nada, o la pregunta del cliente que trajiste. Con tu pareja, reconstrúyelo de 2 maneras usando el menú de la página 4. Escribe el hook.\" Luego pide a 3 parejas que le lean su mejor hook al salón. Aplausos para el más atrevido."
+ },
+ {
+  "id": "D2-13",
+  "minutes": 4.0,
+  "onScreen": "Página 4. Marca 3 para enero.",
+  "activity": "Individual, 2 min.",
+  "workbook": "Redes sociales p.4",
+  "nextLesson": null,
+  "notes": "\"12 formatos, cada uno hace un solo trabajo: alcance, prueba, guardados, lealtad. No inventes nuevos. Marca con un círculo 3 que vas a rotar en enero.\" Regla de los memes: 1 o 2 a la semana, el chiste es sobre ti o sobre el trabajo, nunca sobre un cliente, una casa o un grupo de personas."
+ },
+ {
+  "id": "D2-14",
+  "minutes": 7.0,
+  "onScreen": "Primera semana de vuelta: últimos 3 posts, 4 preguntas.",
+  "activity": "Parejas, 4 min.",
+  "workbook": "Redes sociales p.2 (verificación a solas)",
+  "nextLesson": null,
+  "notes": "\"Escríbelo arriba en la página 3 para que no se te olvide. Ahora: dile a tu pareja cuál de tus 3 formatos te da más nervios probar, y por qué.\" Transición: \"Cada formato vive o muere en los primeros segundos. Vamos a escribir hooks.\""
+ },
+ {
+  "id": "D2-15",
+  "minutes": 1.0,
+  "onScreen": "3 segundos.",
+  "activity": "",
+  "workbook": "Redes sociales p.5",
+  "nextLesson": null,
+  "notes": "\"Ese es el tiempo que tienes antes de que el pulgar se mueva. Los primeros 3 segundos deciden si alguien escucha el resto.\""
+ },
+ {
+  "id": "D2-17",
+  "minutes": 6.0,
+  "onScreen": "Atrapa · Da · Pide",
+  "activity": "",
+  "workbook": "Redes sociales p.5",
+  "nextLesson": null,
+  "notes": "\"Atrapa: una línea que abre una pregunta. Da: 3 puntos, cortos, específicos, locales. Pide: una palabra, como 'comenta PLAN.' Cada video, menos de un minuto.\" Los 5 hooks de arranque de la página 5 están listos para usar mañana."
+ },
+ {
+  "id": "D2-18",
+  "minutes": 3.0,
+  "onScreen": "Un tema. 3 primeras líneas.",
+  "activity": "",
+  "workbook": "Redes sociales p.5 a 6",
+  "nextLesson": null,
+  "notes": "\"Opinión fuerte. Mito. Historia. El mismo tema. ¿Cuál haría que TU cliente se detenga?\" Manos para cada uno. \"No hay respuesta correcta. Por eso escribes 10.\""
+ },
+ {
+  "id": "D2-19",
+  "minutes": 11.0,
+  "onScreen": "Página 6. La pregunta de tu cliente. 10 hooks. 10 minutos. Sin juzgar.",
+  "activity": "Individual, 10 min.",
+  "workbook": "Redes sociales p.6",
+  "nextLesson": null,
+  "notes": "\"Usa la pregunta que trajiste de un cliente real este mes. Escribe un hook para cada uno de los 10 tipos. No juzgues, no pulas. Los hooks malos son parte de encontrar los buenos.\" A los 8 minutos: \"Marca en círculo tus 2 mejores.\""
+ },
+ {
+  "id": "D2-20",
+  "minutes": 6.0,
+  "onScreen": "Puntúa tu mejor hook con tu pareja. En voz alta.",
+  "activity": "Parejas, 3 min cada uno.",
+  "workbook": "Redes sociales p.6 (tarjeta de puntuación)",
+  "nextLesson": null,
+  "notes": "\"Puntúalo en las 7 líneas. 28 o más, lo grabas. De 22 a 27, arregla la línea más débil. Menos de 22, cambia el formato.\" Las parejas se puntúan uno al otro en voz alta."
+ },
+ {
+  "id": "D2-21",
+  "minutes": 7.0,
+  "onScreen": "Pega tu hook. 3 puntos cada uno. Vota.",
+  "activity": "Galería con todo el salón, 5 min; 2 min para leer los ganadores.",
+  "workbook": "Redes sociales p.6",
+  "nextLesson": null,
+  "notes": "\"Escribe tu hook ganador en grande en un sticky. Pégalo en la pared de hooks. Cada uno tiene 3 puntos. Vota por los hooks que TE harían parar a ti.\" Lee los 3 primeros en voz alta. Pregúntales a los autores qué formato usaron."
+ },
+ {
+  "id": "D2-22",
+  "minutes": 6.0,
+  "onScreen": "Grábalo hoy. Tu pareja aguanta el teléfono.",
+  "activity": "Las parejas planifican su sitio y su hora para grabar, 3 min.",
+  "workbook": "Redes sociales p.6 (verifícalo)",
+  "nextLesson": null,
+  "notes": "\"Escoge el sitio ahora: el pasillo, afuera, al lado de la ventana, con la luz en tu cara, no detrás de ti. Tu pareja te graba antes de que se acabe el día. Una sola toma está bien. Es el episodio cero.\" Antes del retiro, prepara una esquina sencilla para grabar, con un ring light si es posible. Transición: \"Ahora: cómo hacer esto cada semana sin pánico.\""
+ },
+ {
+  "id": "D2-23",
+  "minutes": 2.0,
+  "onScreen": "¿Cuándo haces contenido?",
+  "activity": "",
+  "workbook": "Redes sociales p.7",
+  "nextLesson": null,
+  "notes": "Manos para cada una. Ríanse. \"Si la respuesta es pánico, es porque pensar y hacer están pasando al mismo tiempo.\""
+ },
+ {
+  "id": "D2-24",
+  "minutes": 4.0,
+  "onScreen": "Busca · Escribe · Graba · Edita · Programa",
+  "activity": "",
+  "workbook": "Redes sociales p.7",
+  "nextLesson": null,
+  "notes": "\"Una idea a la semana, 6 posts. El lunes piensas, el martes grabas todo en una sola sesión, el miércoles editas y programas. reKo, tu segundo cerebro de AI, ya conoce tu oración, tu cliente, tu área y tu voz. Hace el primer 80%. Tú añades el 20% que solo tú puedes: tu historia, tu opinión, el detalle local. Verifica cada dato.\" Si puedes, enseña 30 segundos de pantalla de reKo haciendo el borrador de la semana de un agente inventado. El estándar mínimo está en la página 7."
+ },
+ {
+  "id": "D2-25",
+  "minutes": 2.0,
+  "onScreen": "Un show que la gente pueda seguir.",
+  "activity": "",
+  "workbook": "Redes sociales p.8",
+  "nextLesson": null,
+  "notes": "\"El mismo nombre, el mismo día, la misma línea de apertura. La gente empieza a esperarlo. Un ejemplo inventado: 'Viernes de Alquilar vs. Comprar. Esta semana: lo que te dan $1,800 al mes.'\""
+ },
+ {
+  "id": "D2-26",
+  "minutes": 8.0,
+  "onScreen": "Página 8. Ponle nombre a tu show. Escribe la línea de apertura. 6 minutos.",
+  "activity": "Individual 6 min, parejas 2 min.",
+  "workbook": "Redes sociales p.8",
+  "nextLesson": null,
+  "notes": "\"Nombre del show, día, la misma línea de apertura, palabras que siempre usas, palabras que nunca usas. Después léele solo tu línea de apertura a tu pareja. ¿Puede adivinar el show?\" Las palabras que nunca usas deben incluir las de Fair Housing y las de exageración de la página 2."
+ },
+ {
+  "id": "D2-27",
+  "minutes": 3.0,
+  "onScreen": "La hora después de publicar.",
+  "activity": "",
+  "workbook": "Redes sociales p.9",
+  "nextLesson": null,
+  "notes": "\"La app le enseña tu post a poca gente primero. Si reaccionan, se lo enseña a más. Así que bloqueas esa hora como una cita: calienta comentando en cuentas locales, publica, envíaselo a 5 personas a las que de verdad les ayuda, compártelo en Stories con un poll, contesta cada comentario con una pregunta.\" Aclara: \"Esta hora eres tú, a mano. ManyChat es para las palabras clave de los ads, eso es El motor.\""
+ },
+ {
+  "id": "D2-28",
+  "minutes": 7.0,
+  "onScreen": "Entró un comentario. Consigue el número en 3 respuestas.",
+  "activity": "Parejas, 2 rondas cada uno, 6 min.",
+  "workbook": "Redes sociales p.9",
+  "nextLesson": null,
+  "notes": "\"La pareja A comenta como follower. La pareja B contesta con una pregunta, lo pasa al DM y pide el mejor número para enviarle el plan. 3 mensajes máximo. Luego cambian, y la segunda ronda es en español.\" Cierre: \"¿Qué tenían en común las mejores respuestas?\" (Terminaban con una pregunta.)"
+ },
+ {
+  "id": "D2-29",
+  "minutes": 3.0,
+  "onScreen": "Los likes no pagan la renta.",
+  "activity": "",
+  "workbook": "Redes sociales p.10",
+  "nextLesson": null,
+  "notes": "\"Cada post sube a alguien un escalón: follower, conversación, contacto, consulta, cliente. Cada lunes, en tu reporte de planificación, escribes 4 números. Los views y los likes se quedan fuera del marcador.\" Señala el marcador de ejemplo en la página 10: muchas conversaciones y pocos contactos significa que pidas el número más temprano."
+ },
+ {
+  "id": "D2-30",
+  "minutes": 6.0,
+  "onScreen": "Pon el recordatorio del lunes. Ahora mismo.",
+  "activity": "Individual 2 min, parejas confirman 2 min.",
+  "workbook": "Redes sociales p.10 (verifícalo)",
+  "nextLesson": null,
+  "notes": "\"Pon el recordatorio del lunes. A la misma hora del reporte de planificación del lunes que bloqueaste ayer. Tu pareja revisa tu marcador cada lunes durante el primer mes.\" Transición: \"Lo orgánico te enseña qué funciona. Después del break, El motor: pagamos para poner lo mejor tuyo frente a la gente correcta.\""
+ },
+ {
+  "id": "D2-32",
+  "minutes": 2.0,
+  "onScreen": "11 PM. Un desconocido está haciendo scroll.",
+  "activity": "",
+  "workbook": "Portada de sección 04, El motor p.1",
+  "nextLesson": null,
+  "notes": "Al regresar del break: \"Bienvenidos de vuelta. Lo orgánico trae a la gente que ya te conoce. El motor trae a la que no.\"\n\n\"En algún lugar de tu área, ahora mismo, alguien está haciendo la matemática de la renta en su teléfono. El motor es cómo ese desconocido termina en el teléfono contigo mañana a las 9 AM. Los referrals son suerte que esperas. Esto es suerte que construyes.\""
+ }
+]

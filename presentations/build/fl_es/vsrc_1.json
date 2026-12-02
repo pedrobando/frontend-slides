@@ -1,0 +1,398 @@
+[
+ {
+  "id": "D1-01",
+  "minutes": 1.0,
+  "onScreen": "El 2027 empieza en este salón.",
+  "activity": "",
+  "workbook": "Apertura p.1 (portada, no hay que abrirlo todavía)",
+  "nextLesson": null,
+  "notes": "\"Buenos días, familia. Bienvenidos. Estos dos días no les voy a dar una conferencia. Ustedes van a escribir, hablar, practicar y salir de aquí con un plan que construyeron con sus propias manos. Si soy yo el que más está hablando, díganmelo.\" Señala la ciudad: Florida. Dale las gracias a quien haya viajado."
+ },
+ {
+  "id": "D1-02",
+  "minutes": 3.0,
+  "onScreen": "Ponte de pie si el 2026 fue tu mejor año.",
+  "activity": "Todo el salón, encuesta de pie, 2 min.",
+  "workbook": "none",
+  "nextLesson": null,
+  "notes": "Espera a que la gente se pare. Luego: \"Quédate de pie si me puedes decir exactamente POR QUÉ fue tu mejor año.\" La mayoría se va a sentar. \"Eso es lo que arreglamos en estos dos días. Un buen año que no puedes explicar es suerte. Un buen año que sí puedes explicar, lo puedes repetir.\" Todos se sientan. Pregúntale a alguien que siguió de pie: \"¿Cuál fue la razón?\" Máximo 30 segundos."
+ },
+ {
+  "id": "D1-03",
+  "minutes": 3.0,
+  "onScreen": "Busca un compañero con quien no te sientas. 60 segundos.",
+  "activity": "En parejas, de pie, 1 min para encontrarse, 2 min para compartir nombre, oficina y \"una cosa que quiero sacar de estos dos días\".",
+  "workbook": "none",
+  "nextLesson": null,
+  "notes": "\"Esta persona es tu compañero de accountability por los dos días y por los primeros 30 días del 2027. Vas a hacer role play con él, revisarle los números y leer su reporte de planificación del lunes cada semana. Escoge a alguien que te haga cumplir, no a alguien que te deje pasar todo.\" Si el número no da par, haz un trío."
+ },
+ {
+  "id": "D1-04",
+  "minutes": 4.0,
+  "onScreen": "Página 2. En voz alta. Todos.",
+  "activity": "Todo el salón lee en voz alta (1 min), parejas comparten (1 min), dos parejas reportan (1 min).",
+  "workbook": "Apertura p.2",
+  "nextLesson": null,
+  "notes": "\"Abran en la página 2. Vamos a leer estos cuatro juntos, en voz alta, con ganas.\" Lean al unísono. Luego: \"Mírate con tu compañero. ¿Cuál de los cuatro te va a costar más a TI? Sé honesto.\" 60 segundos. Llama a dos parejas. Si nadie quiere empezar, pídele a una pareja que arranque. Cierra con todo el salón diciendo juntos la frase final de la página en español."
+ },
+ {
+  "id": "D1-05",
+  "minutes": 4.0,
+  "onScreen": "Mente. Meta. Máquina.",
+  "activity": "",
+  "workbook": "Apertura p.3 (contenido) y p.4 (portada del Día 1)",
+  "nextLesson": null,
+  "notes": "\"Hoy primero arreglamos el lente, después ponemos la meta. Mañana construimos la máquina que la alcanza: redes sociales, ads, buyers, listings. La mayoría de los retiros se saltan la primera caja. Nosotros empezamos ahí porque el mejor plan del mundo se muere si tu cabeza dice 'eso no funciona para mí'.\" Señala la página 3 para la lista completa, no la leas.\n\nTransición: \"Y vamos a empezar justo por ahí, por la cabeza. Por esa frase que todos hemos dicho alguna vez.\""
+ },
+ {
+  "id": "D1-06",
+  "minutes": 2.0,
+  "onScreen": "¿Quién ha dicho 'mi mercado es diferente'?",
+  "activity": "Manos arriba, 3 respuestas, 2 min.",
+  "workbook": "none",
+  "nextLesson": null,
+  "notes": "Levanta tu mano primero. \"Yo lo he dicho. Todos lo hemos dicho. En Puerto Rico, en Orlando, en Tampa, todo el mundo piensa que su mercado es la excepción.\" Pregunta: \"¿Qué otra cosa decimos? Denme otra.\" Toma dos o tres del salón (espera cosas como \"mis clientes no usan redes sociales\", \"ya probé ads\")."
+ },
+ {
+  "id": "D1-07",
+  "minutes": 3.0,
+  "onScreen": "No hay dos iguales.",
+  "activity": "",
+  "workbook": "Abre la mente p.5 (el origen)",
+  "nextLesson": null,
+  "notes": "Cuenta la historia en tus palabras: un agricultor en los 1880 pasó años fotografiando miles de copos de nieve en un microscopio y nunca encontró dos iguales. De ahí viene lo de \"eres único\". \"Y es verdad. TÚ eres único. Tu historia, tu familia, tus clientes. El problema es este: agarramos esa verdad y la convertimos en una pared.\" El workbook tiene las tres partes en la p.5; no las leas."
+ },
+ {
+  "id": "D1-08",
+  "minutes": 3.0,
+  "onScreen": "Excusa | Experimento",
+  "activity": "",
+  "workbook": "Abre la mente p.5 (la trampa, el costo, la tabla de cambio)",
+  "nextLesson": null,
+  "notes": "\"Mismo agente, mismo mercado, misma semana. Uno dice 'eso no funciona aquí' y nunca lo intenta. El otro dice 'vamos a ver cómo podría funcionar aquí' y lo corre 10 veces. La pared te cuesta el listing al que no llamaste, el ad que no corriste.\" Pregunta: \"¿En qué lado viviste más en el 2026?\" No tomes respuestas; deja que se asiente 5 segundos. Señala la tabla de cambio en la p.5 como referencia."
+ },
+ {
+  "id": "D1-10",
+  "minutes": 9.0,
+  "onScreen": "Página 6. Escríbelo. Dóblalo. Séllalo. 5 minutos.",
+  "activity": "Individual, escritura en silencio, 5 min. Doblar la tarjeta.",
+  "workbook": "Abre la mente p.6 (tarjeta sellada)",
+  "nextLesson": null,
+  "notes": "\"La caja 2 es privada. Nadie la lee excepto tú. Escribe la frase que te dices a ti mismo de por qué algo no te va a funcionar. Si empieza con 'mi mercado', 'mis clientes' o 'yo ya probé eso', la encontraste.\" Camina el salón. Debajo de la frase, escriben la pregunta de mente abierta (usando la tabla de cambio). Luego doblan. \"Las abrimos juntos al final de mañana.\" En español: \"Sé honesto. Esto es solo para ti.\""
+ },
+ {
+  "id": "D1-11",
+  "minutes": 3.0,
+  "onScreen": "Resultados primero. Opiniones después. / Primero pruebas, después opinas.",
+  "activity": "",
+  "workbook": "Abre la mente p.5 (la caja de la regla, solo señálala)",
+  "nextLesson": null,
+  "notes": "\"Este es el acuerdo para los dos días. Todo lo que escuchen, primero lo corren tal como se enseña. Cuando tengan resultados, entonces lo adaptan a su estilo. Antes no. Tu opinión de una idea que no has probado no es data.\" Pídele al salón que diga la frase contigo una vez."
+ },
+ {
+  "id": "D1-12",
+  "minutes": 5.0,
+  "onScreen": "Llévala al frente. Luego dile una cosa a tu compañero.",
+  "activity": "Todo el salón lleva las tarjetas a la caja del frente (2 min), parejas comparten (2 min).",
+  "workbook": "Abre la mente p.6 (paso 3, tarjeta doblada)",
+  "nextLesson": null,
+  "notes": "\"Traigan su tarjeta doblada a la caja aquí al frente.\" (Movimiento: todo el mundo de pie.) Cuando regresen: \"Dile a tu compañero una idea que vas a probar en el 2027 aunque sientas que no es para ti.\" 1 minuto cada uno. Transición: \"Ahora vamos a ver lo que ya construiste este año y nunca prendiste.\""
+ },
+ {
+  "id": "D1-13",
+  "minutes": 2.0,
+  "onScreen": "¿Tú los escogiste o ellos te escogieron?",
+  "activity": "",
+  "workbook": "Abre la mente p.7",
+  "nextLesson": null,
+  "notes": "\"Piensa en tus últimos 10 closings. No en el dinero. En la gente. ¿Cómo llegaron a ti?\" Todavía no expliques la F y la R. Déjalos pensar 20 segundos."
+ },
+ {
+  "id": "D1-14",
+  "minutes": 3.0,
+  "onScreen": "Construiste el carro. Ahora guíalo.",
+  "activity": "",
+  "workbook": "Abre la mente p.7 (2026 vs 2027)",
+  "nextLesson": null,
+  "notes": "\"El 2026 fue un año grande de preparación para nosotros. La reunión de Zero to 45, el email mensual, las smart lists. Levanta la mano si montaste algo este año y desde entonces casi no lo has usado.\" Ríete con ellos. \"El 2027 no se trata de aprender más. Se trata de usar lo que ya tienes en el garaje, todas las semanas.\""
+ },
+ {
+  "id": "D1-15",
+  "minutes": 5.0,
+  "onScreen": "Página 8. La caja tres es el oro. 4 minutos.",
+  "activity": "Individual, 4 min.",
+  "workbook": "Abre la mente p.8 (Parte 1)",
+  "nextLesson": null,
+  "notes": "\"Sistemas que montaste, destrezas que aprendiste, y la caja tres: lo que construiste pero todavía no usas. En la caja tres empieza tu 2027. Es dinero que ya pagaste.\" Camina el salón y échale un ojo a las listas de la caja tres."
+ },
+ {
+  "id": "D1-16",
+  "minutes": 6.0,
+  "onScreen": "Página 8. 10 nombres. F o R. 5 minutos.",
+  "activity": "Individual, 5 min, en esta sí se permiten teléfonos.",
+  "workbook": "Abre la mente p.8 (Parte 2)",
+  "nextLesson": null,
+  "notes": "Explícalo de corrido: \"F, tú los encontraste: una llamada, un open house, un ad, una puerta. R, ellos te encontraron: un referral, un cliente que repite, una llamada por el letrero.\" Saquen los teléfonos: busquen sus últimos 10 closings en Lofty. \"Primer nombre y el deal. Circula una letra.\""
+ },
+ {
+  "id": "D1-17",
+  "minutes": 5.0,
+  "onScreen": "Párate en tu número de F.",
+  "activity": "Todo el salón, fila de pie, 4 min, dos entrevistas.",
+  "workbook": "Abre la mente p.8 (totales de yo los encontré / ellos me encontraron)",
+  "nextLesson": null,
+  "notes": "Antes de la sesión, pega números del 0 al 10 a lo largo de la pared de atrás o en el piso. \"Vayan y párense en el número de clientes que TÚ encontraste.\" Mira la forma del salón. Pregúntale a alguien entre 0 y 2: \"¿Cómo se siente cuando los referrals bajan?\" Pregúntale a alguien entre 7 y 10: \"¿Qué es lo que haces todas las semanas?\" \"Los referrals son una bendición. Quiero más para todos ustedes. Pero si todo tu negocio es R, otra persona decide cuándo cobras. Mañana construimos tu lado F.\""
+ },
+ {
+  "id": "D1-19",
+  "minutes": 6.0,
+  "onScreen": "¿Cuál se prende en enero?",
+  "activity": "En parejas, 3 min.",
+  "workbook": "Abre la mente p.8 (verifícalo)",
+  "nextLesson": null,
+  "notes": "\"Léele tu caja tres a tu compañero. Después di cuál UNA vas a correr primero en enero. Circúlala.\" Pídele a dos personas que compartan con el salón. Transición: \"Ahora los números reales. Nadie corrige este libro.\""
+ },
+ {
+  "id": "D1-20",
+  "minutes": 2.0,
+  "onScreen": "Mira atrás. Sin miedo.",
+  "activity": "",
+  "workbook": "Abre la mente p.9",
+  "nextLesson": null,
+  "notes": "\"Acuérdense del acuerdo número 3. Números reales. Nadie recoge este libro. Una brecha te dice hacia dónde apuntar. No te dice quién eres. Si te quedaste corto en el 2026, no eres el único en este salón.\" Abre Lofty ahora; tus números del 2026 salen de ahí. Reparte el reporte impreso de Brokermint de cada agente, boca abajo, uno por persona. Nadie comparte el suyo."
+ },
+ {
+  "id": "D1-22",
+  "minutes": 10.0,
+  "onScreen": "Página 10. Meta. Real. Brecha. Circula la más grande. 6 minutos.",
+  "activity": "Individual, 6 min.",
+  "workbook": "Abre la mente p.10",
+  "nextLesson": null,
+  "notes": "\"Seis números. Si no te pusiste meta, escribe lo que querías en enero. Circula la brecha más grande: esa fila es la que recibe tu atención en el plan.\" Luego la mitad de abajo: logros, lecciones, seguir, parar, empezar. \"Escriban rápido. Dos o tres en cada una. No lo pulan.\""
+ },
+ {
+  "id": "D1-23",
+  "minutes": 3.0,
+  "onScreen": "Un logro. Algo que paras. Díselo a tu compañero.",
+  "activity": "En parejas, 90 segundos cada uno.",
+  "workbook": "Abre la mente p.10 (verifícalo)",
+  "nextLesson": null,
+  "notes": "\"Lee un logro y una cosa que vas a dejar de hacer. Compañero, tu único trabajo es preguntar '¿por qué?' una vez.\" Después: \"Ponle una estrella a la que vas a atacar primero.\""
+ },
+ {
+  "id": "D1-24",
+  "minutes": 2.0,
+  "onScreen": "75 a 1",
+  "activity": "",
+  "workbook": "Abre la mente p.9 (cómo funciona el retorno)",
+  "nextLesson": null,
+  "notes": "\"Esto sale del ejemplo de la página 9. Sphere: $45,000 de GCI con $600 de costo. Eso es 75 dólares de vuelta por cada dólar. La línea de ads en el mismo ejemplo es 3 a 1. No está mal, pero miren la diferencia. Esto no es 'los ads son malos'. Mañana arreglamos los ads. Es 'conoce cuánto te devuelve cada fuente'.\" Pregunta: \"¿Alguien se atreve a adivinar su número de sphere?\""
+ },
+ {
+  "id": "D1-25",
+  "minutes": 3.0,
+  "onScreen": "Una fila. Una división.",
+  "activity": "",
+  "workbook": "Abre la mente p.11",
+  "nextLesson": null,
+  "notes": "\"Cuenten el costo con honestidad: dinero más herramientas pagadas. Letreros, café, la suscripción del portal. Después GCI dividido entre costo. Si una fuente tiene closings y casi no cuesta, esa es tu base. Si una fuente cuesta y no tiene closings, es un hoyo por donde se te va el dinero.\" Haz la división en vivo en un teléfono para que vean que es simple."
+ },
+ {
+  "id": "D1-26",
+  "minutes": 9.0,
+  "onScreen": "Página 11. Cada fuente. Divide. Escoge dos y una. 8 minutos.",
+  "activity": "Individual, 8 min.",
+  "workbook": "Abre la mente p.11",
+  "nextLesson": null,
+  "notes": "\"Saquen su reporte de fuentes de Lofty. Una fila por fuente. Después escojan dos fuentes para meterle más y una para cortar o arreglar.\" Mientras caminas, guía: \"Si no sabes el costo, estímalo y escribe 'est.'\""
+ },
+ {
+  "id": "D1-27",
+  "minutes": 6.0,
+  "onScreen": "Defiéndelo. Solo con números.",
+  "activity": "En parejas, 2.5 min cada uno.",
+  "workbook": "Abre la mente p.11 (verifícalo)",
+  "nextLesson": null,
+  "notes": "\"Compañero A, lee tus dos y tu una. Compañero B, por cada decisión pregunta '¿por qué esa?' La respuesta tiene que tener un número. Nada de 'es que me parece'.\" Cambien a los 2.5 min. Luego: \"Escriban el número al lado de cada decisión.\" Transición al break: \"Después del break, escogen el número que quieren. Y empieza con tu vida, no con tu GCI.\""
+ },
+ {
+  "id": "D1-29",
+  "minutes": 2.0,
+  "onScreen": "¿Por quién lo haces?",
+  "activity": "",
+  "workbook": "Abre la mente p.12",
+  "nextLesson": null,
+  "notes": "Al regresar del break: \"Bienvenidos de vuelta. Antes del break miramos atrás con números. Ahora miramos para adelante.\"\n\n\"¿Por quién lo haces? No me digas 'quiero hacer más dinero'. ¿A quién le cambia la vida si el 2027 es tu mejor año?\" Dales 20 segundos en silencio. \"La mayoría de los planes de negocio empiezan con el GCI. El nuestro empieza con tu vida. El GCI viene después.\""
+ },
+ {
+  "id": "D1-31",
+  "minutes": 7.0,
+  "onScreen": "Página 13. Tus closings. A quién le cambia la vida. 3 minutos.",
+  "activity": "Individual, 3 min.",
+  "workbook": "Abre la mente p.13 (arriba)",
+  "nextLesson": null,
+  "notes": "\"Arriba en la página 13. Escribe tus closings del 2027 al lado de tu mejor año hasta ahora. Después llena las tres cajas. Nombres reales, cosas reales.\" Camina el salón. Si alguien escribe \"libertad financiera\", pregúntale: \"¿Cómo se ve eso un martes?\""
+ },
+ {
+  "id": "D1-32",
+  "minutes": 3.0,
+  "onScreen": "0.75, no 75.",
+  "activity": "",
+  "workbook": "Abre la mente p.12 a 13 (el recibo)",
+  "nextLesson": null,
+  "notes": "\"Aquí hay un agente inventado con un split de 75%. Presupuesto mensual de $4,200 por 12, más ahorros, más impuestos, más gastos del negocio: necesita $82,400 después del split. Divide entre 0.75. No entre 75. Ese decimal es el error que veo todos los años.\" Sobre los impuestos: \"Pregúntale a tu contable. No adivines por lo bajo.\" (El workbook tiene la guía.)"
+ },
+ {
+  "id": "D1-33",
+  "minutes": 9.0,
+  "onScreen": "Arma tu recibo. Tu compañero hace la matemática. 8 minutos.",
+  "activity": "Individual 5 min, en parejas 3 min.",
+  "workbook": "Abre la mente p.13",
+  "nextLesson": null,
+  "notes": "5 minutos para llenar, 3 minutos para intercambiar: \"Tu compañero lee tu recibo línea por línea y hace la división en su teléfono. Si les da distinto, averigüen por qué.\" Circula con una calculadora."
+ },
+ {
+  "id": "D1-34",
+  "minutes": 2.0,
+  "onScreen": "5 / al día.",
+  "activity": "",
+  "workbook": "Abre la mente p.12 (la escalera)",
+  "nextLesson": null,
+  "notes": "\"En la página de ejemplo, un año de $142,857 se reduce a 5 conversaciones al día. No 5 closings. 5 conversaciones. Un año grande se construye con un día pequeño que repites 240 veces.\" Pregunta: \"¿Cuántos tuvieron 5 conversaciones reales de real estate ayer?\" Manos arriba."
+ },
+ {
+  "id": "D1-35",
+  "minutes": 4.0,
+  "onScreen": "GCI → closings → acuerdos → citas → conversaciones",
+  "activity": "",
+  "workbook": "Abre la mente p.12 y p.14",
+  "nextLesson": null,
+  "notes": "Baja por la escalera: GCI promedio por lado, cuántos acuerdos cierran (el ejemplo usa 80%), cuántas citas se convierten en acuerdos (el ejemplo usa la mitad), cuántas conversaciones toma conseguir una cita (el ejemplo usa 20), días de trabajo (240). \"Usen sus propios ratios del 2026 si los tienen. Si no, usen el ejemplo y lo arreglan en marzo.\" Si sabes el GCI promedio real por lado de la correduría, dilo aquí."
+ },
+ {
+  "id": "D1-36",
+  "minutes": 9.0,
+  "onScreen": "Página 14. Baja la escalera. Luego escoge tus tres. 8 minutos.",
+  "activity": "Individual, 8 min.",
+  "workbook": "Abre la mente p.14",
+  "nextLesson": null,
+  "notes": "\"Traigan su meta de GCI del recibo. Una línea a la vez, cada línea usa la de arriba. Después repartan sus closings entre dos o tres fuentes principales, no 10, y nombren la actividad semanal que alimenta cada una. Usen las dos fuentes que escogieron para meterle más en el bloque anterior.\" Terminen con \"Mi 2027 en una línea\" al final de la página."
+ },
+ {
+  "id": "D1-37",
+  "minutes": 5.0,
+  "onScreen": "De pie. Tu año en un respiro.",
+  "activity": "En parejas, de pie, 3 min. Dos voluntarios al salón.",
+  "workbook": "Abre la mente p.14 (mi 2027 en una línea)",
+  "nextLesson": null,
+  "notes": "\"Todo el mundo de pie. Mírense con su compañero. Díganlo así: 'En el 2027 cierro [X], que son [Y] en GCI, que significa [Z] conversaciones al día, mayormente de [fuentes].' Compañero, si lo dice entre dientes, que lo repita.\" Después pide dos voluntarios que lo digan a todo el salón. Aplausos. \"Cada página después de esta apunta a esa línea.\"\n\nTransición: \"Ya tienes el número y sabes por quién lo haces. Pero un número sin calendario es un deseo. Vamos a ver tu semana.\""
+ },
+ {
+  "id": "D1-38",
+  "minutes": 3.0,
+  "onScreen": "¿Qué se come tus 9 AM?",
+  "activity": "En parejas, 1 min, tres respuestas.",
+  "workbook": "none",
+  "nextLesson": null,
+  "notes": "\"Mírate con tu compañero. ¿Qué es lo que normalmente te roba la mañana? ¿El email, un pedido de showing, un fuego en un closing, la escuela de los nenes?\" 1 minuto. Toma tres respuestas. \"Todas esas son reales. Por eso el bloque de lead gen va PRIMERO en el calendario, antes de que otra cosa reclame ese tiempo.\""
+ },
+ {
+  "id": "D1-39",
+  "minutes": 2.0,
+  "onScreen": "Tu calendario es el jefe.",
+  "activity": "",
+  "workbook": "Abre la mente p.15",
+  "nextLesson": null,
+  "notes": "\"La motivación está brutal en un retiro. Un martes lluvioso de febrero, se fue. Lo que queda es lo que está en tu calendario. Tus 5 conversaciones al día se convierten en un bloque de tiempo, las mismas horas cada día de trabajo.\""
+ },
+ {
+  "id": "D1-41",
+  "minutes": 8.0,
+  "onScreen": "Página 15. Verde primero. Mismas horas, 5 días. 5 minutos.",
+  "activity": "Individual, 5 min.",
+  "workbook": "Abre la mente p.15",
+  "nextLesson": null,
+  "notes": "\"Pinten primero el bloque de lead gen, a la misma hora los 5 días. Después citas, follow up, familia y descanso. Si eres papá o mamá, bloquea la recogida de los nenes. Si el domingo es de iglesia y familia, bloquéalo.\" Empujoncito en español: \"La familia también va en el calendario.\""
+ },
+ {
+  "id": "D1-42",
+  "minutes": 4.0,
+  "onScreen": "Saquen el teléfono. Que se repita. Ahora.",
+  "activity": "Individual, 3 min, tú lo demuestras primero en tu teléfono.",
+  "workbook": "Abre la mente p.15 a 16 (casillas)",
+  "nextLesson": null,
+  "notes": "Hazlo en vivo con tu teléfono en la pantalla (duplícalo o enseña una secuencia de capturas). \"Creen el evento. Pónganle 'Lead gen: 5 conversaciones'. Que se repita cada día laborable. Alerta 10 minutos antes. Después hagan otro: lunes, 30 minutos, 'Reporte de planificación'.\" Espera a que todos los teléfonos estén listos."
+ },
+ {
+  "id": "D1-43",
+  "minutes": 4.0,
+  "onScreen": "Todos los días. Todos los lunes.",
+  "activity": "",
+  "workbook": "Abre la mente p.16",
+  "nextLesson": null,
+  "notes": "\"Lado izquierdo, cada día de trabajo, en el mismo orden, está en la página 16. Lado derecho, el lunes, 30 minutos, tu reporte de planificación: escribe la semana pasada, compárala con la meta, nombra un arreglo, textea a tu compañero, bloquea la próxima semana.\" Enseña el arreglo de ejemplo en la página (\"empezar a las 8, no a las 9\") como el tipo de respuesta que quieres. No leas la lista."
+ },
+ {
+  "id": "D1-44",
+  "minutes": 5.0,
+  "onScreen": "Sin bloque verde, no hay café.",
+  "activity": "En parejas, 3 min.",
+  "workbook": "Abre la mente p.16 (casillas, siguiente: Identidad)",
+  "nextLesson": null,
+  "notes": "\"Sin bloque verde, no hay café.\" Ríete. \"Enséñale tu teléfono a tu compañero. ¿El mismo bloque los 5 días? ¿El reporte del lunes bloqueado? Compañero, marca la casilla en su página.\" Luego la transición: \"Esta mañana pusiste la meta. El número necesita una persona. Ahora decides quién es esa persona.\""
+ },
+ {
+  "id": "D1-46",
+  "minutes": 2.0,
+  "onScreen": "¿Quién alcanza el número que escribiste esta mañana?",
+  "activity": "",
+  "workbook": "Identidad p.1",
+  "nextLesson": null,
+  "notes": "Al regresar del almuerzo: \"Bienvenidos de vuelta. Ya tienes el número y tu semana. Esta tarde hablamos de la persona que lo alcanza.\"\n\n\"Esta mañana escribiste un número. Aquí va la verdad dura: la versión 2026 de ti ya tuvo su oportunidad con ese número. ¿Quién tienes que SER en el 2027 para alcanzarlo? ¿Qué hace esa persona a las 8 AM que tú no haces hoy?\" 30 segundos de silencio."
+ },
+ {
+  "id": "D1-47",
+  "minutes": 3.0,
+  "onScreen": "Contrata al tú del 2027.",
+  "activity": "Todo el salón dice respuestas, 1 min.",
+  "workbook": "Identidad p.1",
+  "nextLesson": null,
+  "notes": "\"Imagínate que eres el broker y estás contratando al agente que cierra tu número del 2027. ¿Qué buscarías? ¿Cómo contesta los leads? ¿A qué le dice que no?\" Pídele al salón tres características. Escríbelas en un rotafolio. \"Esa es la persona que vamos a escribir hoy.\""
+ },
+ {
+  "id": "D1-48",
+  "minutes": 3.0,
+  "onScreen": "Escríbelo como si ya fuera verdad.",
+  "activity": "",
+  "workbook": "Identidad p.1 (cuatro cajas, tres palabras)",
+  "nextLesson": null,
+  "notes": "\"En presente. 'Soy', no 'voy a tratar'. Pequeño, real, que se pueda verificar. Que puedas saber si este agente lo hizo o no.\" Luego señala los grupos de tres palabras en la página 1. \"Escoge tres que te hagan sentar un poquito más derecho. O escribe las tuyas.\" Pide a dos voluntarios que digan sus tres palabras en voz alta."
+ },
+ {
+  "id": "D1-49",
+  "minutes": 8.0,
+  "onScreen": "Página 2. Cuatro cajas. Tres palabras. 7 minutos.",
+  "activity": "Individual, 7 min.",
+  "workbook": "Identidad p.2",
+  "nextLesson": null,
+  "notes": "\"Una o dos líneas por caja. La caja 4, a lo que le dices que no, es la que casi todo el mundo se salta. No lo hagas. La línea que sostienes protege tu tiempo en familia y tu comisión.\" Camina el salón. Empujoncito en español para quien se trabe en la caja 2: \"¿Por quién te levantas temprano?\""
+ },
+ {
+  "id": "D1-50",
+  "minutes": 2.0,
+  "onScreen": "31 de diciembre de 2027.",
+  "activity": "",
+  "workbook": "Identidad p.1 (ejemplo)",
+  "nextLesson": null,
+  "notes": "Lee en voz alta el ejemplo inventado de la página 1 de Identidad: en pasado, con números, lugares y personas. Negocio, familia, salud, dinero. 45 segundos. \"Corto y verdadero gana. No es un discurso. Es una promesa que puedes verificar.\""
+ },
+ {
+  "id": "D1-51",
+  "minutes": 4.0,
+  "onScreen": "Escribe la próxima despedida de año. En pasado. 3 minutos.",
+  "activity": "Individual, 3 min.",
+  "workbook": "Identidad p.2 (lo que es verdad el 31 de dic.)",
+  "nextLesson": null,
+  "notes": "\"Ya pasó. ¿Qué es verdad? Números, lugares, personas.\" Camina y busca a cualquiera que esté escribiendo \"espero\"."
+ }
+]

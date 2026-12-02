@@ -1,0 +1,371 @@
+[
+ {
+  "id": "D2-81",
+  "minutes": 5.0,
+  "onScreen": "Eres el listing agent. Tu pareja te llama.",
+  "activity": "En parejas, 2 min cada uno.",
+  "workbook": "Compradores p.11",
+  "nextLesson": null,
+  "notes": "\"B hace de listing agent bien ocupado. A hace las 6 preguntas en orden. B, da una sola pista útil, y solo si te hacen bien la pregunta 4 o la 6. Cambien.\""
+ },
+ {
+  "id": "D2-82",
+  "minutes": 3.0,
+  "onScreen": "Sin noticias, igual se llama.",
+  "activity": "",
+  "workbook": "Compradores p.12",
+  "nextLesson": null,
+  "notes": "\"Bajo contrato, mandan las fechas. Cada una es una tarea en Lofty. La llamada del lunes, todas las semanas, aunque no haya noticias. El silencio pone nerviosos a los buyers.\" Luego: \"Y 'todavía no' no es un no. Ponlos en su etapa, deja la alerta prendida y, cuando vuelvan, empieza la primera llamada otra vez desde el paso 1.\" Señala la página 12."
+ },
+ {
+  "id": "D2-83",
+  "minutes": 4.0,
+  "onScreen": "Tu último tour de verdad. Escribe el texto ahora.",
+  "activity": "Individual, 3 min.",
+  "workbook": "Compradores p.10 (revísala)",
+  "nextLesson": null,
+  "notes": "\"Escribe el texto de resumen que debiste mandar después de tu último tour de verdad. Si todavía sirve, mándalo.\" Puente: \"La misma promesa, del otro lado de la mesa: Listings.\""
+ },
+ {
+  "id": "D2-84",
+  "minutes": 3.0,
+  "onScreen": "¿Dónde se esconde tu próximo listing?",
+  "activity": "En parejas, 1 min.",
+  "workbook": "Listings p.1, Portada de sección 06",
+  "nextLesson": null,
+  "notes": "\"Antes de perseguir a desconocidos: lo más seguro tu próximo listing ya está en tu base de datos. ¿Quién te dijo que tiene casa propia? ¿Quién te compró hace 3 años?\" En parejas: un nombre cada uno, 1 minuto."
+ },
+ {
+  "id": "D2-85",
+  "minutes": 3.0,
+  "onScreen": "6 listas. 10 llamadas al día.",
+  "activity": "",
+  "workbook": "Listings p.1",
+  "nextLesson": null,
+  "notes": "\"Crea 6 smart lists una sola vez en Lofty. 10 llamadas al día, empezando por el último contacto más viejo.\" Luego la parte de cumplimiento, bien clara: compara la lista con el registro Do Not Call cada 31 días, llama de 8 a 8 en la hora del dueño, di tu nombre completo y reThought primero, y \"stop\" quiere decir que lo sacas hoy mismo. En Florida, no más de 3 llamadas en 24 horas sobre el mismo tema, y los textos cuentan como llamadas."
+ },
+ {
+  "id": "D2-86",
+  "minutes": 4.0,
+  "onScreen": "Página 1. Adivina cuántos hay en cada lista.",
+  "activity": "Individual, 3 min.",
+  "workbook": "Listings p.1",
+  "nextLesson": null,
+  "notes": "\"Calcula cuántos nombres tendrías en cada una de las 6 listas. Escribe el número al lado de cada una. Súmalos. Divide entre 10 llamadas al día. Esos son los días de llamadas que ya tienes guardados en tu base de datos.\" Pregunta quién tiene el total más alto del salón."
+ },
+ {
+  "id": "D2-87",
+  "minutes": 3.0,
+  "onScreen": "Todavía se quieren mudar.",
+  "activity": "",
+  "workbook": "Listings p.2",
+  "nextLesson": null,
+  "notes": "\"Un expired es un seller que ya decidió mudarse. El listing se acabó, el plan no. Conoce la diferencia: expired, llámalo. Cancelado, mira el MLS primero. Retirado, no lo solicites. FSBO, es otra llamada, gánate su confianza.\" Los 4 están en la página 2."
+ },
+ {
+  "id": "D2-88",
+  "minutes": 1.0,
+  "onScreen": "Nunca digas la palabra con E.",
+  "activity": "",
+  "workbook": "Listings p.2",
+  "nextLesson": null,
+  "notes": "\"Ya la han oído de 6 agentes hoy. Di: 'Vi que tu casa salió del mercado.' Todo el mundo, en inglés y en español.\" El salón repite la línea en español de la página 2."
+ },
+ {
+  "id": "D2-90",
+  "minutes": 6.0,
+  "onScreen": "7:00 · 7:45 · 8:00",
+  "activity": "",
+  "workbook": "Listings p.2 a 3",
+  "nextLesson": null,
+  "notes": "\"Saca la lista a las 7. Prepárate a las 7:45: historial de precio, días en el mercado, fotos, una cosa que tú cambiarías. Marca a las 8, ni un minuto antes. Anota cada intento el mismo día. La primera llamada que suena preparada se gana la cita.\" Luego, los 6 pasos de la llamada al expired en la página 3, que vamos a correr en vivo en una hora. \"Tú dices un tercio de las palabras. Ellos dicen el resto.\""
+ },
+ {
+  "id": "D2-91",
+  "minutes": 9.0,
+  "onScreen": "Página 5. Un expired real. 10 días. 7 minutos.",
+  "activity": "Individual, 7 min.",
+  "workbook": "Listings p.4 a 5",
+  "nextLesson": null,
+  "notes": "\"Saca un expired del MLS de esta mañana en tu teléfono, solo la calle. Llena el plan: su fecha límite si la puedes adivinar, la hora en que vas a tocar la puerta el Día 3, la fecha de la llamada mensual. Luego échale un ojo a la página 4: las 8 cosas que te van a decir. Las usamos en la ronda en vivo.\" Camina el salón y ayuda a la gente a encontrar expireds en su app del MLS."
+ },
+ {
+  "id": "D2-92",
+  "minutes": 6.0,
+  "onScreen": "Deja el voicemail. Tu pareja lo cronometra. Menos de 20.",
+  "activity": "En parejas, 2 min cada uno, 1 min de calendario.",
+  "workbook": "Listings p.5",
+  "nextLesson": null,
+  "notes": "\"Usa el voicemail de la página 5, con tus propias palabras. Di tu número 2 veces. Tu pareja lo cronometra. Si pasa de 20 segundos, corta y hazlo otra vez.\" Luego: \"Pon mañana a las 7 AM en tu calendario: tu primera mañana de expireds.\"\n\nTransición: \"Ya conseguiste la cita con el seller. Ahora: qué dices en la llamada, cómo te preparas y qué pasa en la mesa.\""
+ },
+ {
+  "id": "D2-93",
+  "minutes": 2.0,
+  "onScreen": "¿Cuándo hablas de precio?",
+  "activity": "",
+  "workbook": "Listings p.6",
+  "nextLesson": null,
+  "notes": "Recoge respuestas. \"De último. Cada respuesta se gana la próxima pregunta. Una pregunta, y escuchas. Si empiezas con el precio, eres un número. Si empiezas con su plan, eres la persona que lo entendió.\""
+ },
+ {
+  "id": "D2-94",
+  "minutes": 3.0,
+  "onScreen": "¿No? Baja un escalón. Nunca te bajes.",
+  "activity": "",
+  "workbook": "Listings p.6",
+  "nextLesson": null,
+  "notes": "\"¿Te dicen que no a la cita? No enganches. Baja un escalón: un recorrido de 20 minutos, después una guía de preparación, después un update del mercado, después su fecha. Nunca bajes 2 de un tirón. Anota el escalón en Lofty antes de marcar el próximo número.\""
+ },
+ {
+  "id": "D2-95",
+  "minutes": 5.0,
+  "onScreen": "Tu pareja dice que no. Tú bajas un escalón. Siempre.",
+  "activity": "En parejas, 2 min cada uno.",
+  "workbook": "Listings p.6",
+  "nextLesson": null,
+  "notes": "\"A hace de seller que le dice que no a todo hasta el escalón 4 o 5. B baja un escalón a la vez, usando la página 6. 2 minutos y cambian.\""
+ },
+ {
+  "id": "D2-96",
+  "minutes": 2.0,
+  "onScreen": "Página 7. Antes de guiar.",
+  "activity": "",
+  "workbook": "Listings p.7",
+  "nextLesson": null,
+  "notes": "\"Un seller de verdad te dice que sí a las 3 cosas que pides: el estado de la hipoteca, la llave, una fecha para las fotos. ¿Menos de 3? Déjalo en la escalera. Camina la casa antes de decidir si va o todavía no. Los disclosures son las respuestas del propio seller. Nunca le digas qué contestar.\""
+ },
+ {
+  "id": "D2-97",
+  "minutes": 3.0,
+  "onScreen": "Sus 3 cosas. Tachadas.",
+  "activity": "",
+  "workbook": "Listings p.8",
+  "nextLesson": null,
+  "notes": "\"En la mesa, pregúntale sus 3 cosas y escríbelas en una libreta. Después enséñale solo las partes del plan que contestan esas 3, y tacha cada una. Es una consulta, no una presentación. 30 minutos, 8 paradas, el mismo orden.\" Las paradas y las líneas de \"todavía no\" están en la página 8. Levanta la portada del #reElevated Marketing Plan."
+ },
+ {
+  "id": "D2-98",
+  "minutes": 2.0,
+  "onScreen": "$24,000",
+  "activity": "",
+  "workbook": "Listings p.9",
+  "nextLesson": null,
+  "notes": "\"Ese es el ejemplo de la página 9: $4,000 al mes en hipoteca, contribuciones, seguro y utilidades, por 6 meses sentada en el mercado. Se fueron. Esperar tiene precio. Enséñale su propia cuenta mensual, no le des un sermón.\""
+ },
+ {
+  "id": "D2-99",
+  "minutes": 3.0,
+  "onScreen": "Enséñale lo que le queda.",
+  "activity": "",
+  "workbook": "Listings p.9",
+  "nextLesson": null,
+  "notes": "\"Los sellers no gastan el precio. Gastan lo que se llevan. El saldo de la hipoteca sale de su propio estado de cuenta, por eso se lo pediste. Nunca menciones una comisión 'normal'. Es lo que acuerden por escrito.\""
+ },
+ {
+  "id": "D2-100",
+  "minutes": 7.0,
+  "onScreen": "El seller dice un precio. Tú preguntas cómo.",
+  "activity": "En parejas, 3 min cada uno, línea en español a coro.",
+  "workbook": "Listings p.9 a 10",
+  "nextLesson": null,
+  "notes": "\"El seller dice un número 10% muy alto. Agente: '¿Cómo llegaste a ese número? Ayúdame a entender.' Y escucha. Después, la pregunta de '¿y si...?' de la página 9. Nunca discutas. 3 minutos cada uno.\" Antes de cambiar, todo el mundo dice en español la pregunta del plan de la página 10: \"¿Esperamos a que lo encuentren, o salimos a buscarlos?\""
+ },
+ {
+  "id": "D2-101",
+  "minutes": 8.0,
+  "onScreen": "¿Desaparezco? Te puedes ir.",
+  "activity": "Manos arriba, parejas 3 min.",
+  "workbook": "Listings p.10",
+  "nextLesson": null,
+  "notes": "\"Hay algo que los sellers temen más que una oferta baja: un agente que desaparece. Quítale ese miedo de encima, por escrito. El feedback el mismo día que llega, una llamada de verdad cada 5 días y, si no cumples, te pueden soltar.\" Pregunta: \"¿Quién en este salón está listo para firmar esa promesa en cada listing en 2027?\" Manos arriba. \"Pues demuéstralo cada semana con el registro de llamadas y los resultados de los anuncios.\" Luego, rápido en parejas: dile la garantía a tu pareja con tus propias palabras, en los 2 idiomas si puedes.\n\nTransición: \"Basta de escuchar. Vamos a hacerlo en vivo, en grupos de 3.\""
+ },
+ {
+  "id": "D2-102",
+  "minutes": 2.0,
+  "onScreen": "Grupos de 3. Agente · Seller · Coach.",
+  "activity": "Formen grupos de 3.",
+  "workbook": "Listings p.13",
+  "nextLesson": null,
+  "notes": "\"Grupos de 3 nuevos, con gente con la que no has practicado hoy. El seller lee la tarjeta de la página 13 en silencio. El coach la lee en voz alta solo después de la ronda. El coach da una sola corrección.\""
+ },
+ {
+  "id": "D2-103",
+  "minutes": 10.0,
+  "onScreen": "Ronda 1 · La llamada. 8 minutos y después la nota.",
+  "activity": "Grupos de 3, 8 min de llamada, 2 min de nota.",
+  "workbook": "Listings p.13 a 14 (Ronda 1)",
+  "nextLesson": null,
+  "notes": "Anuncia el tiempo a los 4 minutos y a 1 minuto. Después de la llamada: 2 minutos para darle nota a la Ronda 1 en la página 14, meta 14 de 20. El coach da una corrección. Roten las sillas."
+ },
+ {
+  "id": "D2-104",
+  "minutes": 10.0,
+  "onScreen": "Ronda 2 · La mesa. Ella quiere $389,900.",
+  "activity": "Grupos de 3, 8 min, 2 min de nota.",
+  "workbook": "Listings p.13 a 14 (Ronda 2)",
+  "nextLesson": null,
+  "notes": "\"Las mismas 3 personas, sillas nuevas. Dana quiere volver a listar a su precio de antes. El CMA dice que más bajo. Deja que ella diga el número primero, pregúntale cómo llegó a él, enséñale lo que le queda y lo que cuesta esperar, y cuadra el check-in de 30 días.\" Nota de la Ronda 2, meta 7 de 10. Roten."
+ },
+ {
+  "id": "D2-105",
+  "minutes": 10.0,
+  "onScreen": "Ronda 3 · La llamada otra vez. Otro agente.",
+  "activity": "Grupos de 3, 8 min, 2 min de nota.",
+  "workbook": "Listings p.14",
+  "nextLesson": null,
+  "notes": "\"Esta vez la tercera persona hace la llamada. Ya todo el mundo fue agente una vez.\" Dale nota. El coach da una corrección."
+ },
+ {
+  "id": "D2-106",
+  "minutes": 3.0,
+  "onScreen": "Tu corrección. En voz alta.",
+  "activity": "Grupos de 3, 2 min.",
+  "workbook": "Listings p.13 a 14",
+  "nextLesson": null,
+  "notes": "\"Escribe tu corrección en la página 14. Después cada uno se la dice a su grupo.\" Pide 2 para todo el salón. Recuerda: después de cada cita real, manda el email de credenciales el mismo día, y cada seller cae en una de las etapas al final de la página 13.\n\nTransición: \"Firmaste el listing. Ahora arranca el reloj: lo que haces en las primeras 48 horas.\""
+ },
+ {
+  "id": "D2-107",
+  "minutes": 3.0,
+  "onScreen": "48 horas.",
+  "activity": "",
+  "workbook": "Listings p.11 a 12 (columna de Florida)",
+  "nextLesson": null,
+  "notes": "\"Aquí, cada MLS pone su propia fecha límite y sus propias reglas de coming soon. Pregúntame antes de prometerle una fecha a un seller.\" Si se mercadea en público, tiene que entrar al MLS en más o menos un día laborable. Antes del retiro, confirma la regla de tu MLS de Florida para este slide."
+ },
+ {
+  "id": "D2-108",
+  "minutes": 3.0,
+  "onScreen": "Firmado · Activo · Fotos · Lanzamiento",
+  "activity": "",
+  "workbook": "Listings p.11 a 12",
+  "nextLesson": null,
+  "notes": "\"El día de las fotos no es el día del listing. Las fotos profesionales toman unos días, y los usas para dejar cada cuarto listo. Camina la casa al firmar con tu teléfono; esas fotos se convierten en la lista de preparación del seller. Todo montado en Lofty como tareas para que nada se escape.\""
+ },
+ {
+  "id": "D2-109",
+  "minutes": 6.0,
+  "onScreen": "Cada detalle. Cada año. 5 minutos.",
+  "activity": "Individual, 5 min.",
+  "workbook": "Listings p.11 (los datos primero)",
+  "nextLesson": null,
+  "notes": "\"Escoge un listing actual o reciente, o tu propia casa. Interior, exterior, comunidad: cada detalle con su año, las amenidades con el tiempo en carro. Después la AI escribe los remarks y tú revisas cada palabra. Describe la casa, nunca quién debería vivir ahí.\""
+ },
+ {
+  "id": "D2-110",
+  "minutes": 3.0,
+  "onScreen": "Llega con números a cada llamada.",
+  "activity": "",
+  "workbook": "Listings p.12",
+  "nextLesson": null,
+  "notes": "\"¿Sin feedback en 24 horas? Llama al agente y pregúntale cuánto pagaría su buyer. Cada 5 días, una llamada de verdad: showings, feedback, resultados de los anuncios, comps nuevos. Y cada listing es un letrero: publícalo en todas partes, después de que esté en el MLS, con el OK del seller.\"\n\nTransición: \"Ese es todo el sistema. Ahora lo ponemos en una sola página, para que sepas dónde mirar cuando algo se pegue.\""
+ },
+ {
+  "id": "D2-111",
+  "minutes": 2.0,
+  "onScreen": "4 pedazos. Un negocio.",
+  "activity": "",
+  "workbook": "Repaso p.1",
+  "nextLesson": null,
+  "notes": "\"2 días, una página. Un negocio de real estate corre con 4 pedazos. Si te falta uno, se estanca. Cada lección que aprendiste esta semana alimentó uno de ellos.\""
+ },
+ {
+  "id": "D2-112",
+  "minutes": 3.0,
+  "onScreen": "Ventas · Mercadeo · Administración · Rendir cuentas",
+  "activity": "",
+  "workbook": "Repaso p.1",
+  "nextLesson": null,
+  "notes": "\"El centro eres tú: identidad y mentalidad. Eso lo defines una vez. Ventas y mercadeo hacen crecer el pie. Administración y rendir cuentas lo mantienen. La página 1 enseña qué lección alimenta cada pedazo.\" Pregunta: \"¿En qué pedazo pensabas menos antes de esta semana?\""
+ },
+ {
+  "id": "D2-113",
+  "minutes": 6.0,
+  "onScreen": "Párate en tu pedazo más débil.",
+  "activity": "Todo el salón se mueve, grupos por esquina 3 min, 4 comparten.",
+  "workbook": "Repaso p.1 a 2",
+  "nextLesson": null,
+  "notes": "\"Ve y párate en la esquina del pedazo que está más débil para ti ahora mismo.\" Mira el salón. \"Habla con la gente de tu esquina: ¿cuál es la única cosa que lo arreglaría? 2 minutos.\" Después, una persona por esquina comparte."
+ },
+ {
+  "id": "D2-114",
+  "minutes": 7.0,
+  "onScreen": "Página 2. Píntalo. Una corrección por pedazo. 6 minutos.",
+  "activity": "Individual, 6 min.",
+  "workbook": "Repaso p.2",
+  "nextLesson": null,
+  "notes": "\"Pinta cada pedazo del 1 al 5: ¿qué tan fuerte está hoy? Un pie desbalanceado te dice por dónde empezar. Después, una corrección por pedazo, una línea cada una.\" Recuerda: \"Vas a pintar este mismo pie otra vez el 31 de marzo.\""
+ },
+ {
+  "id": "D2-115",
+  "minutes": 7.0,
+  "onScreen": "Página 3. Columna de enero. Llénala ahora.",
+  "activity": "Individual 5 min, parejas intercambian 2 min.",
+  "workbook": "Repaso p.3",
+  "nextLesson": null,
+  "notes": "\"El año se gana en los primeros 90 días. Llena enero primero: tu bloque de lead gen, tu vitrina y tus anuncios, tu organización en Lofty, tu reporte de planificación del lunes. Después tu propia fila abajo. Febrero y marzo van en tu primer reporte de planificación del lunes.\" Las parejas intercambian y leen el enero del otro."
+ },
+ {
+  "id": "D2-116",
+  "minutes": 5.0,
+  "onScreen": "¿Estancado? Nombra el pedazo.",
+  "activity": "Todo el salón grita las respuestas, 4 min.",
+  "workbook": "Repaso p.4",
+  "nextLesson": null,
+  "notes": "Lee problemas de la página 4, sin orden, con tus propias palabras: \"Mis leads se enfrían.\" \"Los buyers se reúnen conmigo pero no firman.\" \"Estoy ocupado toda la semana y mis números no se mueven.\" \"Perdí mi por qué.\" El salón grita el pedazo, y luego alguien grita la lección a la que hay que volver. \"Deja este libro en tu escritorio. ¿El mismo problema 2 semanas seguidas? Tráeme la página. Lo arreglamos juntos.\"\n\nTransición: \"Queda una cosa. Ayer, bien temprano, escribiste algo y lo sellaste.\""
+ },
+ {
+  "id": "D2-117",
+  "minutes": 4.0,
+  "onScreen": "¿Te acuerdas de la tarjeta?",
+  "activity": "Todo el salón pasa a recoger las tarjetas, 3 min.",
+  "workbook": "Abre la mente p.6",
+  "nextLesson": null,
+  "notes": "\"Ayer a las 9 AM escribiste la oración que no te deja probar cosas nuevas. Ven a buscarla.\" Todo el mundo pasa a recoger su propia tarjeta. (Que un ayudante las riegue en una mesa para que vaya rápido.)"
+ },
+ {
+  "id": "D2-118",
+  "minutes": 5.0,
+  "onScreen": "¿Todavía es verdad?",
+  "activity": "Individual 2 min, parejas 2 min, 2 voluntarios.",
+  "workbook": "Abre la mente p.6",
+  "nextLesson": null,
+  "notes": "\"Ábrela. Léela para ti. Después de 2 días, ¿esa oración todavía es verdad? Debajo, escribe la pregunta de mente abierta que vas a hacerte en su lugar. Algo como: '¿Cómo voy a hacer que esto funcione aquí?'\" 2 minutos en silencio. Luego: \"Si te animas, léele la oración vieja y la pregunta nueva a tu pareja.\" Pide 2 voluntarios valientes que las lean para todo el salón."
+ },
+ {
+  "id": "D2-119",
+  "minutes": 6.0,
+  "onScreen": "Firma tu año.",
+  "activity": "Individual 4 min, pareja de testigo 1 min.",
+  "workbook": "Apéndice (tarjeta de compromiso); Abre la mente p.14; Repaso p.2",
+  "nextLesson": null,
+  "notes": "\"Vete a la tarjeta de compromiso en el apéndice. Escribe tu línea para 2027 de la página 14 de Abre la mente, tu corrección por pedazo del repaso, y fírmala. Tu pareja firma como testigo.\" Antes del retiro, confirma el número de página de la tarjeta de compromiso en el apéndice; no estaba en los archivos resumidos."
+ },
+ {
+  "id": "D2-120",
+  "minutes": 4.0,
+  "onScreen": "Lunes, 11 de enero. 31 de marzo.",
+  "activity": "Individual, 2 min, teléfonos.",
+  "workbook": "Repaso p.3 (31 de marzo), Abre la mente p.16 (reporte del lunes)",
+  "nextLesson": null,
+  "notes": "\"2 fechas en tu teléfono ahora mismo. Lunes, 11 de enero: tu primer reporte de planificación del lunes, compartido con tu pareja. 31 de marzo: le volvemos a dar nota al pie juntos. El pedazo que menos creció escoge tus próximos 90 días.\" Antes del retiro, confirma el plan de seguimiento: quién lleva los reportes de planificación del lunes, si hay check-in mensual, y el formato de la sesión del 31 de marzo (en la oficina o por Zoom)."
+ },
+ {
+  "id": "D2-121",
+  "minutes": 4.0,
+  "onScreen": "Juntos.",
+  "activity": "",
+  "workbook": "Repaso p.5 (una nota de tu broker)",
+  "nextLesson": null,
+  "notes": "No pongas tu nota en la pantalla; dila. 2 minutos sobre lo que viste en este salón estos 2 días y lo que \"juntos\" significa para su año. Que sea sobre ellos. Termina pidiéndole a todo el salón que diga junto el lema de Repaso p.5, en español. Después en inglés."
+ },
+ {
+  "id": "D2-122",
+  "minutes": 2.0,
+  "onScreen": "Gracias. Ahora, a construirlo.",
+  "activity": "",
+  "workbook": "none",
+  "nextLesson": null,
+  "notes": "\"Gracias por 2 días de trabajo de verdad. Paso a paso. Nos vemos el 8 de enero.\" Aplausos. Foto de grupo con las tarjetas firmadas en alto."
+ }
+]
