@@ -482,6 +482,22 @@ DAYS = {
 }
 
 
+def renumber(out):
+    """Swap outline ids (D1-25, D1-25Q) for the slide's real position, the same number the presenter counter shows."""
+    parts = re.split(r'(<section class="slide)', out)
+    total = len(parts[1::2])
+    res, n = [parts[0]], 0
+    for i in range(1, len(parts), 2):
+        n += 1
+        sec = parts[i + 1]
+        sec = re.sub(r'(data-notes="&gt; |data-notes="> )D[12]-\d+Q?\d* · (?:Pregunta rápida · )?',
+                     lambda m: f'{m.group(1)}Diapositiva {n} de {total} · ' + ('Pregunta rápida · ' if 'Pregunta' in m.group(0) else ''), sec, count=1)
+        sec = re.sub(r'(data-notes="(?:&gt;|>) )(?!Diapositiva)', lambda m: f'{m.group(1)}Diapositiva {n} de {total} · ', sec, count=1)
+        sec = re.sub(r'(<div class="foot"><span>[^<]*</span><span>[^<]*?) · D[12]-\d+</span>', rf'\1 · {n}</span>', sec, count=1)
+        res += [parts[i], sec]
+    return ''.join(res)
+
+
 def build(day):
     bd.DAYS = {day: DAYS[day]}
     f, n = bd.build(day)
@@ -490,6 +506,7 @@ def build(day):
     out = out.replace('| 2027 Agent Retreat</title>', '| Retiro de Agentes 2027 · Florida</title>')
     out = out.replace('content="2027 Agent Retreat"', 'content="Retiro de Agentes 2027 · Florida"')
     out = localize(out)
+    out = renumber(out)
     open(p, 'w', encoding='utf-8').write(out)
     return f, n
 
