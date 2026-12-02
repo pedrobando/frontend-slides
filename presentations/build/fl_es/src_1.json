@@ -1,0 +1,398 @@
+[
+ {
+  "id": "D1-01",
+  "onScreen": "2027 starts in this room.",
+  "visual": "Full-bleed photo of your agents at a closing, an open house or last year's event. reThought logo small, bottom corner, only on this slide.",
+  "notes": "\"Buenos días, familia. Welcome. For the next two days, I'm not going to lecture you. You're going to write, talk, practice and leave with a plan you built with your own hands. If I'm doing most of the talking, call me on it.\" Point to the city: Milwaukee or Florida. Thank anyone who traveled.",
+  "activity": "",
+  "workbook": "Opening p.1 (cover, no need to open yet)",
+  "blockTitle": "Welcome, agreements, partners"
+ },
+ {
+  "id": "D1-02",
+  "onScreen": "Stand if 2026 was your best year.",
+  "visual": "Black screen, white type, green underline under \"best.\"",
+  "notes": "Wait for people to stand. Then: \"Stay standing if you can tell me exactly WHY it was your best year.\" Most will sit. \"That's what these two days fix. A good year you can't explain is luck. A good year you can explain, you can repeat.\" Everyone sits. Ask one person still standing: \"What was the reason?\" Keep it to 30 seconds.",
+  "activity": "Whole room, standing poll, 2 min.",
+  "workbook": "none",
+  "blockTitle": "Welcome, agreements, partners"
+ },
+ {
+  "id": "D1-03",
+  "onScreen": "Find a partner you don't sit with. 60 seconds.",
+  "visual": "Two coffee cups clinking, or two people shaking hands. Large green timer: 1:00.",
+  "notes": "\"This person is your accountability partner for both days and for the first 30 days of 2027. You'll role play with them, check their math, and read their Monday planning report every week. Pick someone who will hold you to it, not someone who will let you off easy.\" If the room is uneven, make one trio.",
+  "activity": "Pairs, standing, 1 min to find, 2 min to trade name, office, and \"one thing I want from these two days.\"",
+  "workbook": "none",
+  "blockTitle": "Welcome, agreements, partners"
+ },
+ {
+  "id": "D1-04",
+  "onScreen": "Page 2. Out loud. All of us.",
+  "visual": "Photo of a room of people reading together, or simply the number 2, huge, green.",
+  "notes": "\"Open to page 2. We read these four together, out loud, like we mean it.\" Read in unison. Then: \"Turn to your partner. Which one of the four is going to be hardest for YOU? Be honest.\" 60 seconds. Call on two pairs. If nobody wants to go first, ask one pair to start. End with the room saying the closing line on the page together in Spanish.",
+  "activity": "Whole room reads aloud (1 min), pair share (1 min), two pairs report (1 min).",
+  "workbook": "Opening p.2",
+  "blockTitle": "Welcome, agreements, partners"
+ },
+ {
+  "id": "D1-05",
+  "onScreen": "Mind. Target. Machine.",
+  "visual": "Three boxes left to right. Box 1 \"Mind\" and box 2 \"Target\" in green labeled Day 1. Box 3 \"Machine\" in navy labeled Day 2. Nothing else.",
+  "notes": "\"Today we fix the lens first, then we set the target. Tomorrow we build the machine that hits it: social media, ads, buyers, listings. Most retreats skip the first box. We start there because the best plan in the world dies if your head says 'that won't work for me.'\" Point to page 3 for the full list, do not read it.",
+  "activity": "",
+  "workbook": "Opening p.3 (contents) and p.4 (Day 1 cover)",
+  "blockTitle": "Welcome, agreements, partners"
+ },
+ {
+  "id": "D1-06",
+  "onScreen": "Who has said 'my market is different'?",
+  "visual": "Plain white, black type. Quotation marks in green.",
+  "notes": "Raise your own hand first. \"I have. Every one of us has. In Puerto Rico, in Orlando, in Milwaukee, everybody thinks their market is the exception.\" Ask: \"What else do we say? Give me another one.\" Take two or three from the room (expect \"my clients don't do social media,\" \"I tried ads\").",
+  "activity": "Hands up, 3 call-outs, 2 min.",
+  "workbook": "none",
+  "blockTitle": "The snowflake"
+ },
+ {
+  "id": "D1-07",
+  "onScreen": "No two alike.",
+  "visual": "Full-bleed macro photo of a single snowflake on black. (For Florida: \"Yes, I know we don't get snow. Stay with me.\")",
+  "notes": "Tell the origin story in your words: a farmer in the 1880s spent years photographing thousands of snowflakes under a microscope and never found two the same. That's where \"you're one of a kind\" comes from. \"And it's true. You ARE one of a kind. Your story, your family, your clients. Here's the problem: we take that true thing and we turn it into a wall.\" Workbook p.5 has the three parts; don't read them.",
+  "activity": "",
+  "workbook": "Open the Mind p.5 (origin)",
+  "blockTitle": "The snowflake"
+ },
+ {
+  "id": "D1-08",
+  "onScreen": "Excuse | Experiment",
+  "visual": "Split screen. Left, navy: a brick wall. Right, green: an open door.",
+  "notes": "\"Same agent, same market, same week. One says 'that won't work here' and it never gets tried. The other says 'let's see how it could work here' and runs it ten times. The wall costs you the listing you didn't call, the ad you didn't run.\" Ask: \"Which side did you live on more in 2026?\" Don't take answers; let it sit 5 seconds. Point to the swap table on p.5 as their reference.",
+  "activity": "",
+  "workbook": "Open the Mind p.5 (the trap, the cost, the swap table)",
+  "blockTitle": "The snowflake"
+ },
+ {
+  "id": "D1-10",
+  "onScreen": "Page 6. Write it. Fold it. Seal it. 5 minutes.",
+  "visual": "A folded paper card with a green seal sticker. Timer 5:00.",
+  "notes": "\"Box 2 is private. Nobody reads it but you. Write the sentence you tell yourself about why something won't work for you. If it starts with 'my market,' 'my clients' or 'I tried that,' you found it.\" Walk the room. Under the sentence, they write the open-mind question (use the swap table). Then fold. \"We open these together at the very end of tomorrow.\" En español: \"Sé honesto. Esto es solo para ti.\"",
+  "activity": "Individual, silent writing, 5 min. Fold the card.",
+  "workbook": "Open the Mind p.6 (sealed card)",
+  "blockTitle": "The snowflake"
+ },
+ {
+  "id": "D1-11",
+  "onScreen": "Results first. Opinions second. / Primero pruebas, después opinas.",
+  "visual": "Two stacked words, \"Results\" big in green, \"Opinions\" smaller in gray below.",
+  "notes": "\"Here's the deal for two days. Everything you hear, you run as taught first. When you have results, then you adapt it to your style. Not before. Your opinion of an idea you haven't tried isn't data.\" Ask the room to say the Spanish line with you once.",
+  "activity": "",
+  "workbook": "Open the Mind p.5 (the rule box, point only)",
+  "blockTitle": "The snowflake"
+ },
+ {
+  "id": "D1-12",
+  "onScreen": "Walk it up. Then tell your partner one thing.",
+  "visual": "Photo of a wooden box or envelope labeled \"Día 2.\"",
+  "notes": "\"Bring your folded card to the box up front.\" (Movement: everybody up.) When they're back: \"Tell your partner one idea you're going to try in 2027 even if it feels like it's not for you.\" 1 minute each. Bridge: \"Now let's look at what you already built this year and never turned on.\"",
+  "activity": "Whole room walks cards to the front box (2 min), pair share (2 min).",
+  "workbook": "Open the Mind p.6 (step 3, card folded)",
+  "blockTitle": "The snowflake"
+ },
+ {
+  "id": "D1-13",
+  "onScreen": "Did you choose them, or did they choose you?",
+  "visual": "Photo of a front door with a hand knocking, split with a phone ringing.",
+  "notes": "\"Think about your last ten closings. Not the money. The people. How did they get to you?\" Don't explain F and R yet. Let them think 20 seconds.",
+  "activity": "",
+  "workbook": "Open the Mind p.7",
+  "blockTitle": "2026 built it, 2027 runs it"
+ },
+ {
+  "id": "D1-14",
+  "onScreen": "You built the car. Now drive it.",
+  "visual": "A new car in a garage under a cover, keys on the hood.",
+  "notes": "\"2026 was a big setup year for us. The Zero to 45 meeting, the monthly email, smart lists. Raise your hand if you set up something this year and haven't really used it since.\" Laugh with them. \"2027 isn't about learning more. It's about using what's already in your garage, every week.\"",
+  "activity": "",
+  "workbook": "Open the Mind p.7 (2026 vs 2027)",
+  "blockTitle": "2026 built it, 2027 runs it"
+ },
+ {
+  "id": "D1-15",
+  "onScreen": "Page 8. Box three is the gold. 4 minutes.",
+  "visual": "Three empty boxes, the third outlined in green.",
+  "notes": "\"Systems you set up, skills you learned, and box three: what you built but don't use yet. Box three is where your 2027 starts. It's money already paid for.\" Walk the room and peek at box three lists.",
+  "activity": "Individual, 4 min.",
+  "workbook": "Open the Mind p.8 (Part 1)",
+  "blockTitle": "2026 built it, 2027 runs it"
+ },
+ {
+  "id": "D1-16",
+  "onScreen": "Page 8. Ten names. F or R. 5 minutes.",
+  "visual": "A large F and a large R, side by side, green and navy.",
+  "notes": "Explain in one breath: \"F, you found them: a call, an open house, an ad, a door. R, they found you: a referral, a repeat, a sign call.\" Phones out: pull last 10 closings from Lofty. \"First name and the deal. Circle one letter.\"",
+  "activity": "Individual, 5 min, phones allowed for this one.",
+  "workbook": "Open the Mind p.8 (Part 2)",
+  "blockTitle": "2026 built it, 2027 runs it"
+ },
+ {
+  "id": "D1-17",
+  "onScreen": "Stand on your number of F's.",
+  "visual": "A number line 0 to 10 across the screen, green dots.",
+  "notes": "Before the session, tape numbers 0 to 10 along the back wall or floor. \"Go stand on the number of clients YOU found.\" Look at the shape of the room. Ask someone near 0 to 2: \"How does it feel when the referrals slow down?\" Ask someone near 7 to 10: \"What's the one thing you do every week?\" \"Referrals are a blessing. I want more of them for all of you. But if all your business is R, somebody else decides when you get paid. Tomorrow builds your F side.\"",
+  "activity": "Whole room, standing line-up, 4 min, two interviews.",
+  "workbook": "Open the Mind p.8 (I found / they found me totals)",
+  "blockTitle": "2026 built it, 2027 runs it"
+ },
+ {
+  "id": "D1-19",
+  "onScreen": "Which one gets switched on in January?",
+  "visual": "A light switch, flipped to on, green.",
+  "notes": "\"Read your box three to your partner. Then say which ONE you will run first in January. Circle it.\" Ask two people to share with the room. Bridge: \"Now the real numbers. Nobody grades this book.\"",
+  "activity": "Pairs, 3 min.",
+  "workbook": "Open the Mind p.8 (check it)",
+  "blockTitle": "2026 built it, 2027 runs it"
+ },
+ {
+  "id": "D1-20",
+  "onScreen": "Look back. Don't flinch.",
+  "visual": "Car rear-view mirror with a sunrise road behind.",
+  "notes": "\"Remember agreement number three. Real numbers. Nobody collects this book. A gap tells you where to aim. It doesn't tell you who you are. If you came up short in 2026, you're not the only one in this room.\" Pull up Lofty now; your 2026 numbers come from there. Hand out each agent's printed Brokermint report, face down, one per person. Nobody shares theirs.",
+  "activity": "",
+  "workbook": "Open the Mind p.9",
+  "blockTitle": "Look back"
+ },
+ {
+  "id": "D1-22",
+  "onScreen": "Page 10. Goal. Actual. Gap. Circle the biggest. 6 minutes.",
+  "visual": "Three column headers, the third with a green circle drawn around it. Timer 6:00.",
+  "notes": "\"Six numbers. If you didn't set a goal, write what you wanted in January. Circle the biggest gap: that row gets your attention in the plan.\" Then the bottom half: wins, lessons, keep, stop, start. \"Write fast. Two or three each. Don't polish.\"",
+  "activity": "Individual, 6 min.",
+  "workbook": "Open the Mind p.10",
+  "blockTitle": "Look back"
+ },
+ {
+  "id": "D1-23",
+  "onScreen": "One win. One stop. Tell your partner.",
+  "visual": "Thumbs up and a stop sign, side by side.",
+  "notes": "\"Read one win and one thing you're stopping. Partner, your only job is to ask 'why?' once.\" After: \"Star the one you'll act on first.\"",
+  "activity": "Pairs, 90 seconds each.",
+  "workbook": "Open the Mind p.10 (check it)",
+  "blockTitle": "Look back"
+ },
+ {
+  "id": "D1-24",
+  "onScreen": "75 to 1",
+  "visual": "The number huge in green, small gray label: \"sample page, sphere and past clients.\"",
+  "notes": "\"This is from the sample on page 9. Sphere: $45,000 in GCI on $600 of cost. That's 75 dollars back for every dollar. The ad line on the same sample is 3 to 1. Not bad, but look at the difference. This isn't 'ads are bad.' Tomorrow we fix ads. It's 'know what each source pays you back.'\" Ask: \"Anybody want to guess their own sphere number?\"",
+  "activity": "",
+  "workbook": "Open the Mind p.9 (how the return works)",
+  "blockTitle": "Look back"
+ },
+ {
+  "id": "D1-25",
+  "onScreen": "One row. One division.",
+  "visual": "Zoom on a single filled row of the source table (made-up agent, sample numbers): Open houses · 3 closings · $21,000 GCI · $450 cost (signs, snacks, flyers) · return about 47 to 1. Draw the division as a big green fraction.",
+  "notes": "\"Count the cost honest: money plus paid tools. Signs, coffee, the portal subscription. Then GCI divided by cost. If a source has closings and almost no cost, that's your foundation. If a source has cost and no closings, it's a leak.\" Do the division live on a phone so they see it's simple.",
+  "activity": "",
+  "workbook": "Open the Mind p.11",
+  "blockTitle": "Look back"
+ },
+ {
+  "id": "D1-26",
+  "onScreen": "Page 11. Every source. Divide. Pick two and one. 8 minutes.",
+  "visual": "Two green up arrows, one red scissors icon. Timer 8:00.",
+  "notes": "\"Pull your Lofty source report. One row per source. Then choose two sources to double down on and one to cut or fix.\" Coach while walking: \"If you don't know the cost, estimate and write 'est.'\"",
+  "activity": "Individual, 8 min.",
+  "workbook": "Open the Mind p.11",
+  "blockTitle": "Look back"
+ },
+ {
+  "id": "D1-27",
+  "onScreen": "Defend it. Numbers only.",
+  "visual": "A judge's gavel, or a boxing glove, light and playful.",
+  "notes": "\"Partner A, read your two and your one. Partner B, for each choice ask 'why that one?' The answer has to have a number in it. No 'I just feel like it.'\" Switch after 2.5 min. Then: \"Write the number next to each choice.\" Bridge to break: \"After the break, you pick the number you want. And it starts with your life, not your GCI.\"",
+  "activity": "Pairs, 2.5 min each.",
+  "workbook": "Open the Mind p.11 (check it)",
+  "blockTitle": "Look back"
+ },
+ {
+  "id": "D1-29",
+  "onScreen": "¿Por quién lo haces?",
+  "visual": "Full-bleed photo of a family at a front door with keys (stock or one of your closings with written OK).",
+  "notes": "\"Who do you do it for? Not 'I want to make more money.' Who changes if 2027 is your best year?\" Give them 20 silent seconds. \"Most business plans start with GCI. Ours starts with your life. The GCI comes after.\"",
+  "activity": "",
+  "workbook": "Open the Mind p.12",
+  "blockTitle": "Your number and your plan"
+ },
+ {
+  "id": "D1-31",
+  "onScreen": "Page 13. Your closings. Who it changes. 3 minutes.",
+  "visual": "Three empty cards labeled with icons only: a house, a soccer ball, a mirror.",
+  "notes": "\"Top of page 13. Write your 2027 closings next to your best year so far. Then fill the three boxes. Real names, real things.\" Walk the room. If someone writes \"financial freedom,\" ask \"What would that look like on a Tuesday?\"",
+  "activity": "Individual, 3 min.",
+  "workbook": "Open the Mind p.13 (top)",
+  "blockTitle": "Your number and your plan"
+ },
+ {
+  "id": "D1-32",
+  "onScreen": "0.75, not 75.",
+  "visual": "Zoom on the bottom of a made-up receipt (sample numbers): Needed after split $82,400 ÷ 0.75 = $109,867. Circle the 0.75 in green, cross out a \"75\" in red.",
+  "notes": "\"Here's a made-up agent with a 75% split. Monthly budget $4,200 times 12, plus savings, plus taxes, plus business costs: $82,400 needed after split. Divide by 0.75. Not 75. That one decimal is the mistake I see every year.\" On taxes: \"Ask your accountant. Don't guess low.\" (Workbook has the guideline.)",
+  "activity": "",
+  "workbook": "Open the Mind p.12 to 13 (the receipt)",
+  "blockTitle": "Your number and your plan"
+ },
+ {
+  "id": "D1-33",
+  "onScreen": "Build your receipt. Partner runs the math. 8 minutes.",
+  "visual": "A paper receipt, long, curling. Timer 8:00.",
+  "notes": "5 minutes to fill, 3 minutes to swap: \"Your partner reads your receipt line by line and does the division on their phone. If you get different answers, find out why.\" Circulate with a calculator.",
+  "activity": "Individual 5 min, pairs 3 min.",
+  "workbook": "Open the Mind p.13",
+  "blockTitle": "Your number and your plan"
+ },
+ {
+  "id": "D1-34",
+  "onScreen": "5 / a day.",
+  "visual": "The number 5 filling half the screen, green. \"a day\" small underneath.",
+  "notes": "\"On the sample page, a $142,857 year comes down to five conversations a day. Not five closings. Five conversations. A big year is built from a small day that you repeat 240 times.\" Ask: \"How many of you had five real conversations about real estate yesterday?\" Hands.",
+  "activity": "",
+  "workbook": "Open the Mind p.12 (the ladder)",
+  "blockTitle": "Your number and your plan"
+ },
+ {
+  "id": "D1-35",
+  "onScreen": "GCI → closings → agreements → appointments → conversations",
+  "visual": "A five-rung ladder, labels only, no numbers. The bottom rung glows green.",
+  "notes": "Walk down the ladder: average GCI per side, how many agreements close (sample uses 80%), how many appointments become agreements (sample uses half), how many conversations it takes to get one appointment (sample uses 20), working days (240). \"Use your own 2026 ratios if you have them. If you don't, use the sample and fix it in March.\" If you know the brokerage's real average GCI per side, say it here.",
+  "activity": "",
+  "workbook": "Open the Mind p.12 and p.14",
+  "blockTitle": "Your number and your plan"
+ },
+ {
+  "id": "D1-36",
+  "onScreen": "Page 14. Down the ladder. Then pick your three. 8 minutes.",
+  "visual": "The same ladder, now with blanks. Timer 8:00.",
+  "notes": "\"Bring your GCI target from the receipt. One line at a time, each line uses the one above. Then split your closings across two or three primary sources, not ten, and name the weekly activity that feeds each one. Use the two sources you picked to double down on in the last block.\" Finish with \"My 2027 on one line\" at the bottom of the page.",
+  "activity": "Individual, 8 min.",
+  "workbook": "Open the Mind p.14",
+  "blockTitle": "Your number and your plan"
+ },
+ {
+  "id": "D1-37",
+  "onScreen": "Stand up. Your year in one breath.",
+  "visual": "A microphone, or a person speaking with a fist raised.",
+  "notes": "\"Everybody up. Face your partner. Say it like this: 'In 2027 I close [X], which is [Y] in GCI, which means [Z] conversations a day, mostly from [sources].' Partner, if they mumble, make them say it again.\" Then ask two volunteers to say it to the whole room. Applause. \"Every page after this points back to that line.\"",
+  "activity": "Pairs, standing, 3 min. Two volunteers to the room.",
+  "workbook": "Open the Mind p.14 (my 2027 on one line)",
+  "blockTitle": "Your number and your plan"
+ },
+ {
+  "id": "D1-38",
+  "onScreen": "What eats your 9 AM?",
+  "visual": "A clock at 9:00 with a giant bite taken out of it.",
+  "notes": "\"Turn to your partner. What usually steals your morning? Email, a showing request, a fire at a closing, the kids' school?\" 1 minute. Take three answers. \"Every one of those is real. That's why the lead gen block goes on the calendar FIRST, before anything else can claim the time.\"",
+  "activity": "Pairs, 1 min, three call-outs.",
+  "workbook": "none",
+  "blockTitle": "Your rhythm"
+ },
+ {
+  "id": "D1-39",
+  "onScreen": "Your calendar is the boss.",
+  "visual": "A phone calendar screenshot with a green block every morning, Monday to Friday.",
+  "notes": "\"Motivation is great at a retreat. On a rainy Tuesday in February, it's gone. What's left is what's on your calendar. Your five conversations a day become a block of time, same hours every working day.\"",
+  "activity": "",
+  "workbook": "Open the Mind p.15",
+  "blockTitle": "Your rhythm"
+ },
+ {
+  "id": "D1-41",
+  "onScreen": "Page 15. Green first. Same hours, five days. 5 minutes.",
+  "visual": "A blank weekly grid with one green row lit across Monday to Friday. Timer 5:00.",
+  "notes": "\"Color the lead gen block first, same time all five days. Then appointments, follow-up, family and rest. If you're a parent, block pickup. If Sunday is church and family, block it.\" Spanish nudge: \"La familia también va en el calendario.\"",
+  "activity": "Individual, 5 min.",
+  "workbook": "Open the Mind p.15",
+  "blockTitle": "Your rhythm"
+ },
+ {
+  "id": "D1-42",
+  "onScreen": "Phones out. Make it repeat. Now.",
+  "visual": "The phone \"repeat every weekday\" setting, zoomed.",
+  "notes": "Do it live with your phone on the screen (mirror it or show a screenshot sequence). \"Create the event. Name it 'Lead gen: 5 conversations.' Repeat every weekday. Alert 10 minutes before. Then make a second one: Monday, 30 minutes, 'Planning report.'\" Wait until every phone is done.",
+  "activity": "Individual, 3 min, you demonstrate on your phone first.",
+  "workbook": "Open the Mind p.15 to 16 (check boxes)",
+  "blockTitle": "Your rhythm"
+ },
+ {
+  "id": "D1-43",
+  "onScreen": "Every day. Every Monday.",
+  "visual": "Two columns. Left: a sun icon with six small dots (the daily list). Right: a single Monday calendar icon with \"30\" on it.",
+  "notes": "\"Left side, every working day, same order, it's on page 16. Right side, Monday, 30 minutes, your planning report: write last week, compare to target, name one fix, text your partner, block next week.\" Show the sample fix on the page (\"start at 8, not 9\") as the kind of answer you want. Don't read the list.",
+  "activity": "",
+  "workbook": "Open the Mind p.16",
+  "blockTitle": "Your rhythm"
+ },
+ {
+  "id": "D1-44",
+  "onScreen": "Sin bloque verde, no hay café.",
+  "visual": "A green block icon next to a coffee cup. Playful.",
+  "notes": "\"No green block, no coffee.\" Laugh. \"Show your partner your phone. Same block all five days? Monday report blocked? Partner, check the box on their page.\" Then the bridge: \"This morning you set the target. The number needs a person. Next, you decide who that person is.\"",
+  "activity": "Pairs, 3 min.",
+  "workbook": "Open the Mind p.16 (check boxes, next: Identity)",
+  "blockTitle": "Your rhythm"
+ },
+ {
+  "id": "D1-46",
+  "onScreen": "Who hits the number you wrote this morning?",
+  "visual": "Full-bleed photo of a person looking in a mirror, slightly out of focus.",
+  "notes": "\"This morning you wrote a number. Here's the hard truth: the 2026 version of you already had a chance at that number. Who do you have to BE in 2027 to hit it? What does that person do at 8 AM that you don't do today?\" 30 seconds of silence.",
+  "activity": "",
+  "workbook": "Identity p.1",
+  "blockTitle": "Identity: who you are becoming"
+ },
+ {
+  "id": "D1-47",
+  "onScreen": "Hire the 2027 you.",
+  "visual": "An empty interview chair facing a desk, warm light.",
+  "notes": "\"Imagine you're the broker, and you're hiring the agent who closes your 2027 number. What would you look for? How do they answer leads? What do they say no to?\" Ask the room for three traits. Write them on a flip chart. \"That's who we're writing today.\"",
+  "activity": "Whole room call-out, 1 min.",
+  "workbook": "Identity p.1",
+  "blockTitle": "Identity: who you are becoming"
+ },
+ {
+  "id": "D1-48",
+  "onScreen": "Write it like it's already true.",
+  "visual": "Zoom on one filled box (made-up agent): \"I am the agent who... calls back every lead before 7 PM, even on game nights.\" Green underline under \"calls back.\"",
+  "notes": "\"Present tense. 'I am,' not 'I will try to.' Small, real, checkable. You can tell if this agent did it or not.\" Then point to the three-word sets on page 1. \"Pick three that make you sit up a little straighter. Or write your own.\" Ask two volunteers to say their three words out loud.",
+  "activity": "",
+  "workbook": "Identity p.1 (four boxes, three words)",
+  "blockTitle": "Identity: who you are becoming"
+ },
+ {
+  "id": "D1-49",
+  "onScreen": "Page 2. Four boxes. Three words. 7 minutes.",
+  "visual": "Four empty boxes, three blank lines below. Timer 7:00.",
+  "notes": "\"One or two lines a box. Box 4, what you say no to, is the one most people skip. Don't. The line you hold protects your family time and your fee.\" Walk the room. Spanish nudge for anyone stuck on box 2: \"¿Por quién te levantas temprano?\"",
+  "activity": "Individual, 7 min.",
+  "workbook": "Identity p.2",
+  "blockTitle": "Identity: who you are becoming"
+ },
+ {
+  "id": "D1-50",
+  "onScreen": "December 31, 2027.",
+  "visual": "A calendar page torn to Dec 31, confetti, a sunset.",
+  "notes": "Read the made-up sample on Identity page 1 out loud: past tense, with numbers, places and people. Business, family, health, money. 45 seconds. \"Short and true wins. It isn't a speech. It's a promise you can check.\"",
+  "activity": "",
+  "workbook": "Identity p.1 (sample)",
+  "blockTitle": "Identity: who you are becoming"
+ },
+ {
+  "id": "D1-51",
+  "onScreen": "Write next New Year's Eve. Past tense. 3 minutes.",
+  "visual": "Timer 3:00 over a blurred fireworks photo.",
+  "notes": "\"It already happened. What's true? Numbers, places, people.\" Walk and look for anyone writing \"I hope.\"",
+  "activity": "Individual, 3 min.",
+  "workbook": "Identity p.2 (what is true on Dec 31)",
+  "blockTitle": "Identity: who you are becoming"
+ }
+]

@@ -1,0 +1,371 @@
+[
+ {
+  "id": "D2-81",
+  "onScreen": "You're the listing agent. Your partner calls.",
+  "visual": "Two phones, one labeled \"listing agent.\"",
+  "notes": "\"B plays a busy listing agent. A asks the six questions in order. B, give one useful hint only if they ask question 4 or 6 well. Switch.\"",
+  "activity": "Pairs, 2 min each.",
+  "workbook": "Buyers p.11",
+  "blockTitle": "Showings, offer to keys"
+ },
+ {
+  "id": "D2-82",
+  "onScreen": "No news is still a call.",
+  "visual": "A phone calendar with every Monday marked.",
+  "notes": "\"Under contract, the dates rule. Each one is a task in the brew. The Monday call, every week, even with no news. Silence makes buyers nervous.\" Then: \"And not ready is not a no. Stage them, keep the alert on, and when they come back, start the first call again from step one.\" Point to page 12.",
+  "activity": "",
+  "workbook": "Buyers p.12",
+  "blockTitle": "Showings, offer to keys"
+ },
+ {
+  "id": "D2-83",
+  "onScreen": "Your last real tour. Write the text now.",
+  "visual": "A phone keyboard, cursor blinking.",
+  "notes": "\"Write the recap text you should have sent after your last real tour. If it's still useful, send it.\" Bridge: \"Same promise, other side of the table: Listings.\"",
+  "activity": "Individual, 3 min.",
+  "workbook": "Buyers p.10 (check it)",
+  "blockTitle": "Showings, offer to keys"
+ },
+ {
+  "id": "D2-84",
+  "onScreen": "Where is your next listing hiding?",
+  "visual": "A phone showing a contact list, one name glowing.",
+  "notes": "\"Before you chase strangers: your next listing is probably already in your database. Who told you they own? Who bought from you three years ago?\" Pairs: one name each, 1 minute.",
+  "activity": "Pairs, 1 min.",
+  "workbook": "Listings p.1, Section cover 06",
+  "blockTitle": "Where sellers are, expireds"
+ },
+ {
+  "id": "D2-85",
+  "onScreen": "Six lists. Ten calls a day.",
+  "visual": "Six small icons in a 2x3 grid: house with a tag, calendar, handshake, map pin, expired clock, \"for sale\" sign.",
+  "notes": "\"Build six smart lists once in Lofty. Ten calls a day, oldest last contact first.\" Then the compliance line, clearly: scrub against Do Not Call every 31 days, call 8 to 8 owner's time, full name and reThought first, \"stop\" means removed today. In Florida, no more than three calls in 24 hours on the same subject, and texts count as calls. Before the retreat, confirm any Wisconsin-specific calling rules for the Milwaukee version.",
+  "activity": "",
+  "workbook": "Listings p.1",
+  "blockTitle": "Where sellers are, expireds"
+ },
+ {
+  "id": "D2-86",
+  "onScreen": "Page 1. Guess how many on each list.",
+  "visual": "Six blank number boxes.",
+  "notes": "\"Estimate how many names you'd have on each of the six lists. Write the number next to each one. Total it. Divide by ten calls a day. That's how many days of calls are already sitting in your database.\" Ask for the biggest total in the room.",
+  "activity": "Individual, 3 min.",
+  "workbook": "Listings p.1",
+  "blockTitle": "Where sellers are, expireds"
+ },
+ {
+  "id": "D2-87",
+  "onScreen": "They still want to move.",
+  "visual": "A front yard with an empty sign post, the sign removed.",
+  "notes": "\"An expired is a seller who already decided to move. The listing ended, the plan didn't. Know the difference: expired, call it. Canceled, check the MLS first. Withdrawn, don't solicit. FSBO, a different call, earn trust.\" All four on page 2.",
+  "activity": "",
+  "workbook": "Listings p.2",
+  "blockTitle": "Where sellers are, expireds"
+ },
+ {
+  "id": "D2-88",
+  "onScreen": "Never say the E-word.",
+  "visual": "The word \"EXPIRED\" stamped in red, crossed out.",
+  "notes": "\"They've heard it from six agents today. Say: 'I noticed your home came off the market.' Everybody, in Spanish too.\" Room repeats the Spanish line from page 2.",
+  "activity": "",
+  "workbook": "Listings p.2",
+  "blockTitle": "Where sellers are, expireds"
+ },
+ {
+  "id": "D2-90",
+  "onScreen": "7:00 · 7:45 · 8:00",
+  "visual": "Three clock faces, the 8:00 one green.",
+  "notes": "\"Pull the list at 7. Prep at 7:45: price history, days, photos, one thing you'd change. Dial at 8, not one minute before. Log every attempt the same day. The first call that sounds prepared gets the interview.\" Then the six moves of the expired call on page 3, which we'll run live in an hour. \"You say a third of the words. They say the rest.\"",
+  "activity": "",
+  "workbook": "Listings p.2 to 3",
+  "blockTitle": "Where sellers are, expireds"
+ },
+ {
+  "id": "D2-91",
+  "onScreen": "Page 5. One real expired. Ten days. 7 minutes.",
+  "visual": "A ten-day calendar strip. Timer 7:00.",
+  "notes": "\"Pull one expired from this morning's MLS on your phone, street only. Fill the plan: their deadline if you can guess it, your Day 3 door time, the monthly call date. Then glance at page 4: the eight things they'll say. We use them in the live round.\" Walk and help people find expireds in their MLS app.",
+  "activity": "Individual, 7 min.",
+  "workbook": "Listings p.4 to 5",
+  "blockTitle": "Where sellers are, expireds"
+ },
+ {
+  "id": "D2-92",
+  "onScreen": "Leave the voicemail. Partner times it. Under 20.",
+  "visual": "Stopwatch at 0:20 in red.",
+  "notes": "\"Use the voicemail on page 5, changed to your words. Say your number twice. Partner times it. Over 20 seconds, cut and redo.\" Then: \"Put tomorrow at 7 AM on your calendar: your first expired morning.\"",
+  "activity": "Pairs, 2 min each, 1 min calendar.",
+  "workbook": "Listings p.5",
+  "blockTitle": "Where sellers are, expireds"
+ },
+ {
+  "id": "D2-93",
+  "onScreen": "When do you talk price?",
+  "visual": "A price tag hanging off a doorknob, face down.",
+  "notes": "Take answers. \"Last. Every answer earns the next question. One question, then listen. If you lead with price, you're a number. If you lead with their plan, you're the person who understood it.\"",
+  "activity": "",
+  "workbook": "Listings p.6",
+  "blockTitle": "The call, the prep, the table"
+ },
+ {
+  "id": "D2-94",
+  "onScreen": "No? Step down. Never step off.",
+  "visual": "A five-rung ladder, a small figure stepping down one rung, green.",
+  "notes": "\"They say no to the appointment? Don't hang up. Step down one rung: a 20-minute walk-through, then a prep guide, then a market update, then their date. Never jump two. Write the rung in Lofty before you dial the next number.\"",
+  "activity": "",
+  "workbook": "Listings p.6",
+  "blockTitle": "The call, the prep, the table"
+ },
+ {
+  "id": "D2-95",
+  "onScreen": "Partner says no. You step down. Every time.",
+  "visual": "The ladder with a red \"NO\" at each rung.",
+  "notes": "\"A plays a seller who says no to everything until rung 4 or 5. B steps down one rung at a time, using page 6. Two minutes, then switch.\"",
+  "activity": "Pairs, 2 min each.",
+  "workbook": "Listings p.6",
+  "blockTitle": "The call, the prep, the table"
+ },
+ {
+  "id": "D2-96",
+  "onScreen": "Page 7. Before you drive.",
+  "visual": "Car keys and a folded paper on a passenger seat.",
+  "notes": "\"A real seller says yes to all three asks: the mortgage statement, the key, a photo date. Fewer? Keep them on the ladder. Walk the home before you decide go or not yet. Disclosures are the seller's own answers. Never coach them.\"",
+  "activity": "",
+  "workbook": "Listings p.7",
+  "blockTitle": "The call, the prep, the table"
+ },
+ {
+  "id": "D2-97",
+  "onScreen": "Their three things. Crossed off.",
+  "visual": "A yellow legal pad with three handwritten items, each crossed off with a green pen.",
+  "notes": "\"At the table, ask their three things and write them on a pad. Then show only the pieces of the plan that answer those three, and cross each one off. It's a consultation, not a presentation. Thirty minutes, eight stops, same order.\" The stops and the \"not yet\" lines are on page 8. Hold up the #reElevated Marketing Plan cover.",
+  "activity": "",
+  "workbook": "Listings p.8",
+  "blockTitle": "The call, the prep, the table"
+ },
+ {
+  "id": "D2-98",
+  "onScreen": "$24,000",
+  "visual": "The number huge, a calendar with six pages flying off.",
+  "notes": "\"That's the sample on page 9: $4,000 a month in mortgage, taxes, insurance and utilities, times six months sitting. Gone. Waiting has a price. Show them their own monthly bill, not a lecture.\"",
+  "activity": "",
+  "workbook": "Listings p.9",
+  "blockTitle": "The call, the prep, the table"
+ },
+ {
+  "id": "D2-99",
+  "onScreen": "Show what they keep.",
+  "visual": "A made-up walk-away sheet (sample numbers): Sale price $415,000 · Payoff −$236,000 · Fee: as agreed in writing · Closing costs −$5,200 · Taxes prorated −$3,100 · \"What you walk away with\" in green, blank for the fee line.",
+  "notes": "\"Sellers don't spend the price. They spend what they walk away with. Their payoff comes from their own statement, that's why you asked for it. Never quote a 'usual' fee rate. It's whatever you agree in writing.\"",
+  "activity": "",
+  "workbook": "Listings p.9",
+  "blockTitle": "The call, the prep, the table"
+ },
+ {
+  "id": "D2-100",
+  "onScreen": "Seller names a price. You ask how.",
+  "visual": "A speech bubble with a question mark and a dollar sign.",
+  "notes": "\"Seller says a number 10% too high. Agent: 'How did you land on that number? Help me understand.' Then listen. Then the what-if question from page 9. Never argue. 3 minutes each.\" Before switching, everyone says the plan question from page 10 in Spanish: \"¿Esperamos a que lo encuentren, o salimos a buscarlos?\"",
+  "activity": "Pairs, 3 min each, choral Spanish line.",
+  "workbook": "Listings p.9 to 10",
+  "blockTitle": "The call, the prep, the table"
+ },
+ {
+  "id": "D2-101",
+  "onScreen": "Go quiet? They're free to go.",
+  "visual": "Two signatures on a single line, one agent, one seller.",
+  "notes": "\"Sellers fear one thing more than a low offer: an agent who disappears. Take that fear off the table in writing. Feedback the day it comes in, a real call every five days, and if you don't keep it, they can let you go.\" Ask: \"Who in this room is ready to sign that promise on every listing in 2027?\" Hands. \"Then prove it every week with the call log and the ad results.\" Then a quick pair: say the guarantee to your partner in your own words, both languages if you can.",
+  "activity": "Hands, pairs 3 min.",
+  "workbook": "Listings p.10",
+  "blockTitle": "The call, the prep, the table"
+ },
+ {
+  "id": "D2-102",
+  "onScreen": "Threes. Agent · Seller · Coach.",
+  "visual": "Three chairs in a triangle.",
+  "notes": "\"New threes, people you haven't practiced with today. The seller reads the card on page 13 silently. The coach reads it out loud only after the round. Coach gives one fix only.\"",
+  "activity": "Form threes.",
+  "workbook": "Listings p.13",
+  "blockTitle": "The expired call, live, in threes"
+ },
+ {
+  "id": "D2-103",
+  "onScreen": "Round 1 · The call. 8 minutes, then score.",
+  "visual": "Timer 8:00, phone icon.",
+  "notes": "Call time at 4 minutes and 1 minute. After the call: 2 minutes to score Round 1 on page 14, goal 14 of 20. Coach gives one fix. Rotate seats.",
+  "activity": "Threes, 8 min call, 2 min score.",
+  "workbook": "Listings p.13 to 14 (Round 1)",
+  "blockTitle": "The expired call, live, in threes"
+ },
+ {
+  "id": "D2-104",
+  "onScreen": "Round 2 · The table. She wants $389,900.",
+  "visual": "Timer 8:00, a kitchen table icon.",
+  "notes": "\"Same three people, new seats. Dana wants to relist at her old price. The CMA says lower. Let her say the number first, ask how she landed on it, show the walk-away and the cost of waiting, set the 30-day check-in.\" Score Round 2, goal 7 of 10. Rotate.",
+  "activity": "Threes, 8 min, 2 min score.",
+  "workbook": "Listings p.13 to 14 (Round 2)",
+  "blockTitle": "The expired call, live, in threes"
+ },
+ {
+  "id": "D2-105",
+  "onScreen": "Round 3 · The call again. New agent.",
+  "visual": "Timer 8:00.",
+  "notes": "\"Third person runs the call this time. Everyone has now been agent once.\" Score it. Coach gives one fix.",
+  "activity": "Threes, 8 min, 2 min score.",
+  "workbook": "Listings p.14",
+  "blockTitle": "The expired call, live, in threes"
+ },
+ {
+  "id": "D2-106",
+  "onScreen": "Your one fix. Out loud.",
+  "visual": "A single green wrench.",
+  "notes": "\"Write your one fix on page 14. Then each person says it to their three.\" Take two to the room. Remind: after every real appointment, send the credentials email the same day, and every seller lands in one of the stages at the bottom of page 13.",
+  "activity": "Threes, 2 min.",
+  "workbook": "Listings p.13 to 14",
+  "blockTitle": "The expired call, live, in threes"
+ },
+ {
+  "id": "D2-107",
+  "onScreen": "48 hours.",
+  "visual": "The number huge, a small Wisconsin outline (Milwaukee) or a question mark over a Florida outline (Florida).",
+  "notes": "Milwaukee: \"In Wisconsin, it's on the MLS within 48 hours of signing, from midnight of the contract date. Weekends count.\" Florida: \"Here, each MLS sets its own deadline and coming-soon rules. Ask me before you promise a seller a date.\" Both: marketed in public means it goes in the MLS within about a business day. Before the retreat, confirm your Florida MLS rule for the slide.",
+  "activity": "",
+  "workbook": "Listings p.11 to 12 (state columns)",
+  "blockTitle": "Signed to live"
+ },
+ {
+  "id": "D2-108",
+  "onScreen": "Signed · Live · Photos · Launch",
+  "visual": "Four steps on a timeline: Day 0, 48 hours, Day 2 to 5, Launch day.",
+  "notes": "\"Photo day isn't listing day. Pro photos take a few days, and you use them to get every room ready. Walk it at signing with your phone; those photos become the seller's prep list. Built in Lofty as tasks so nothing slips.\"",
+  "activity": "",
+  "workbook": "Listings p.11 to 12",
+  "blockTitle": "Signed to live"
+ },
+ {
+  "id": "D2-109",
+  "onScreen": "Every feature. Every year. 5 minutes.",
+  "visual": "A clipboard with lines, a calendar icon. Timer 5:00.",
+  "notes": "\"Pick a current or recent listing, or your own home. Interior, exterior, community: every feature with a year, amenities with drive times. Then AI writes the remarks and you check every word. Describe the home, never who should live there.\"",
+  "activity": "Individual, 5 min.",
+  "workbook": "Listings p.11 (facts first)",
+  "blockTitle": "Signed to live"
+ },
+ {
+  "id": "D2-110",
+  "onScreen": "Bring numbers to every call.",
+  "visual": "Left: a phone with \"um, nothing new...\" Right: a phone with a small chart.",
+  "notes": "\"No feedback in 24 hours? Call the agent and ask what their buyer would pay. Every five days, a real call: showings, feedback, ad results, new comps. And every listing is a sign: post it everywhere, after it's on the MLS, with the seller's OK.\"",
+  "activity": "",
+  "workbook": "Listings p.12",
+  "blockTitle": "Signed to live"
+ },
+ {
+  "id": "D2-111",
+  "onScreen": "Four slices. One business.",
+  "visual": "A real pie cut into four, overhead shot, warm light.",
+  "notes": "\"Two days, one page. A real estate business runs on four slices. Miss one and it stalls. Every lesson you learned this week fed one of them.\"",
+  "activity": "",
+  "workbook": "Recap p.1",
+  "blockTitle": "Recap: the business pie"
+ },
+ {
+  "id": "D2-112",
+  "onScreen": "Sales · Marketing · Admin · Accountability",
+  "visual": "The pie as a clean diagram, four labeled slices, \"You\" in a green circle at the center.",
+  "notes": "\"Center is you: identity and mindset. You set it once. Sales and marketing grow the pie. Admin and accountability keep it. Page 1 shows which lesson feeds which slice.\" Ask: \"Which slice did you think about the least before this week?\"",
+  "activity": "",
+  "workbook": "Recap p.1",
+  "blockTitle": "Recap: the business pie"
+ },
+ {
+  "id": "D2-113",
+  "onScreen": "Stand in your weakest slice.",
+  "visual": "The four labels in the screen corners, matching the room corners (reuse the corner signs from El motor, relabeled).",
+  "notes": "\"Go stand in the corner of the slice that's weakest for you right now.\" Look at the room. \"Talk to the people in your corner: what's the one thing that would fix it? Two minutes.\" Then one person per corner shares.",
+  "activity": "Whole room moves, corner groups 3 min, 4 shares.",
+  "workbook": "Recap p.1 to 2",
+  "blockTitle": "Recap: the business pie"
+ },
+ {
+  "id": "D2-114",
+  "onScreen": "Page 2. Shade it. One fix per slice. 6 minutes.",
+  "visual": "An unshaded pie with a green marker beside it. Timer 6:00.",
+  "notes": "\"Shade each slice 1 to 5: how strong is it today? A lopsided pie shows where to start. Then one fix per slice, one line each.\" Remind: \"You'll shade this same pie again on March 31.\"",
+  "activity": "Individual, 6 min.",
+  "workbook": "Recap p.2",
+  "blockTitle": "Recap: the business pie"
+ },
+ {
+  "id": "D2-115",
+  "onScreen": "Page 3. January column. Fill it now.",
+  "visual": "A January calendar page with four colored rows.",
+  "notes": "\"The year gets won in the first 90 days. Fill January first: your lead gen block, your storefront and ads, your Lofty sort, your Monday planning report. Then your own row at the bottom. February and March go in your first Monday planning report.\" Partners swap and read each other's January.",
+  "activity": "Individual 5 min, pairs swap 2 min.",
+  "workbook": "Recap p.3",
+  "blockTitle": "Recap: the business pie"
+ },
+ {
+  "id": "D2-116",
+  "onScreen": "Stuck? Name the slice.",
+  "visual": "A compass, the four slice names at N, E, S, W.",
+  "notes": "Read problems from page 4, out of order, in your own words: \"My leads go cold.\" \"Buyers meet me but don't sign.\" \"I'm busy all week and my numbers are flat.\" \"I lost my why.\" Room shouts the slice, then someone shouts the lesson to go back to. \"Keep this book on your desk. Same problem two weeks in a row? Bring the page to me. We fix it together.\"",
+  "activity": "Whole room call-out, 4 min.",
+  "workbook": "Recap p.4",
+  "blockTitle": "Recap: the business pie"
+ },
+ {
+  "id": "D2-117",
+  "onScreen": "Remember the card?",
+  "visual": "The box from Day 1 morning, lid open, cards inside.",
+  "notes": "\"Yesterday at 9 AM you wrote the sentence that keeps you from trying new things. Come get it.\" Everyone walks up to collect their own card. (Have a helper spread them on a table so it moves quickly.)",
+  "activity": "Whole room walks to collect cards, 3 min.",
+  "workbook": "Open the Mind p.6",
+  "blockTitle": "Sealed card, commitment, close"
+ },
+ {
+  "id": "D2-118",
+  "onScreen": "Is it still true?",
+  "visual": "The card, unfolded, on a table, blurry handwriting.",
+  "notes": "\"Open it. Read it to yourself. After two days, is that sentence still true? Under it, write the open-mind question you'll ask instead. Something like: 'How will I make this work here?'\" Silent 2 minutes. Then: \"If you're willing, read the old sentence and the new question to your partner.\" Ask two brave volunteers to read to the room.",
+  "activity": "Individual 2 min, pairs 2 min, two volunteers.",
+  "workbook": "Open the Mind p.6",
+  "blockTitle": "Sealed card, commitment, close"
+ },
+ {
+  "id": "D2-119",
+  "onScreen": "Sign your year.",
+  "visual": "A pen on a signature line, green ink.",
+  "notes": "\"Turn to the commitment card in the appendix. Write your one line for 2027 from page 14 of Open the Mind, your one fix per slice from the recap, and sign it. Your partner signs as witness.\" Before the retreat, confirm the commitment card page number in the appendix; it was not in the condensed files.",
+  "activity": "Individual 4 min, partner witness 1 min.",
+  "workbook": "Appendix (commitment card); Open the Mind p.14; Recap p.2",
+  "blockTitle": "Sealed card, commitment, close"
+ },
+ {
+  "id": "D2-120",
+  "onScreen": "Monday, Jan 11. March 31.",
+  "visual": "Two calendar pages, both circled in green.",
+  "notes": "\"Two dates in your phone now. Monday, January 11: your first Monday planning report, shared with your partner. March 31: we rescore the pie together. The slice that grew the least picks your next 90 days.\" Before the retreat, confirm the follow-up plan: who runs the Monday planning reports, any monthly check-in, and the March 31 session format (in office or Zoom).",
+  "activity": "Individual, 2 min, phones.",
+  "workbook": "Recap p.3 (March 31), Open the Mind p.16 (Monday report)",
+  "blockTitle": "Sealed card, commitment, close"
+ },
+ {
+  "id": "D2-121",
+  "onScreen": "Juntos.",
+  "visual": "The Day 1 group photo, full-bleed, slowly zooming in.",
+  "notes": "Don't put your note on the screen; say it. Two minutes on what you saw in this room these two days and what \"juntos\" means for their year. Keep it about them. End by asking the whole room to say the motto from Recap p.5 together, in Spanish. Then in English.",
+  "activity": "",
+  "workbook": "Recap p.5 (a note from your broker)",
+  "blockTitle": "Sealed card, commitment, close"
+ },
+ {
+  "id": "D2-122",
+  "onScreen": "Gracias. Now go build it.",
+  "visual": "reThought Real Estate logo, white space, green accent line.",
+  "notes": "\"Thank you for two days of real work. Paso a paso. See you on January 8.\" Applause. Group photo with the signed cards held up.",
+  "activity": "",
+  "workbook": "none",
+  "blockTitle": "Sealed card, commitment, close"
+ }
+]

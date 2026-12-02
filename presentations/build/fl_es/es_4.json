@@ -1,0 +1,398 @@
+[
+ {
+  "id": "D2-33",
+  "onScreen": "Atención → Captura → Conversión",
+  "visual": "Tres cajas. Íconos pequeños: un ojo, un imán, un apretón de manos.",
+  "notes": "\"Atención: el avatar le da forma al contenido y los anuncios encuentran a la gente. Captura: ManyChat recoge el contacto y envía la guía. Conversión: Lofty te avisa, tú llamas, Seguimiento toma el control y el marcador te dice qué arreglar. Siempre en ese orden.\" Señala la página 1 para ver las 8 partes.",
+  "activity": "",
+  "workbook": "El motor p.1",
+  "blockTitle": "El motor: la máquina y el kit"
+ },
+ {
+  "id": "D2-35",
+  "onScreen": "Página 2. Marca lo que tienes. Ponle fecha al resto. 6 minutos.",
+  "visual": "Una lista de cotejo con algunas marcas verdes y algunas líneas de fecha en blanco. Timer 6:00.",
+  "notes": "\"Cada cosa lleva una marca o una fecha de 'listo para'. Después, tu presupuesto mensual de anuncios, más o menos el 10% del GCI que quieres, y la fecha en que tu máquina sale en vivo.\" Recuerda: categoría Housing en cada anuncio, siempre. ManyChat pide consentimiento antes de recoger información de contacto.",
+  "activity": "Individual, 6 min.",
+  "workbook": "El motor p.2",
+  "blockTitle": "El motor: la máquina y el kit"
+ },
+ {
+  "id": "D2-36",
+  "onScreen": "¿Qué falta?",
+  "visual": "Un rompecabezas con una pieza afuera.",
+  "notes": "\"Tu compañero lee tu kit y te hace una sola pregunta: ¿qué falta? Antes del receso, entra a cada herramienta en tu celular y confirma que puedes acceder.\" Di quién en la oficina ayuda a los agentes a configurar Meta Ads Manager y ManyChat.",
+  "activity": "En parejas, 3 min.",
+  "workbook": "El motor p.2 (verifícalo)",
+  "blockTitle": "El motor: la máquina y el kit"
+ },
+ {
+  "id": "D2-37",
+  "onScreen": "¿Qué no deja dormir a tu buyer a las 11 PM?",
+  "visual": "Un techo oscuro, visto desde una cama.",
+  "notes": "\"No es 'quieren una casa.' ¿Qué es lo que piensan a las 11 PM? Díselo a tu compañero con las palabras de tu cliente, no con las tuyas.\" Toma 3 respuestas. Escucha por \"me subieron la renta otra vez,\" \"no sé si mi crédito da.\"",
+  "activity": "En parejas, 1 min, 3 respuestas en voz alta.",
+  "workbook": "El motor p.3 a 4",
+  "blockTitle": "Tu cliente y los anuncios"
+ },
+ {
+  "id": "D2-38",
+  "onScreen": "Si le hablas a todos, nadie te oye.",
+  "visual": "Izquierda: un megáfono apuntando a un estadio lleno. Derecha: una persona en un sofá mirando su celular, asintiendo.",
+  "notes": "\"Cuando un anuncio trata de servirle a todo el mundo, nadie siente que se escribió para él. Describe una sola situación con exactitud y miles de personas que la viven piensan 'ese soy yo.' Las situaciones te mantienen seguro con Fair Housing: rentando, mudándose, la casa se les quedó chiquita, buscando algo más pequeño. Nunca edad, familia, religión u origen.\"",
+  "activity": "",
+  "workbook": "El motor p.3",
+  "blockTitle": "Tu cliente y los anuncios"
+ },
+ {
+  "id": "D2-39",
+  "onScreen": "Dos situaciones. Dos hooks.",
+  "visual": "Una tarjeta de avatar inventada, de Florida: 11 PM \"revisando su puntuación de crédito otra vez\" · intentó \"una calculadora online que le dijo que no\" · le da miedo \"que su crédito lo deje rentando para siempre\" · hook: \"¿Crees que tu crédito está muy bajo para comprar en Kissimmee? Vamos a verificarlo de verdad.\"",
+  "notes": "\"La P3, lo que les da miedo decir en voz alta, se convierte en el hook. Dicho con cariño. Un solo miedo en 3 lugares: el anuncio, el DM, la llamada.\"",
+  "activity": "",
+  "workbook": "El motor p.4",
+  "blockTitle": "Tu cliente y los anuncios"
+ },
+ {
+  "id": "D2-40",
+  "onScreen": "Página 4. Contesta como tu cliente. El miedo se vuelve el hook. 6 minutos.",
+  "visual": "3 signos de interrogación, el tercero en verde. Timer 6:00.",
+  "notes": "\"Escribe con sus palabras, no con las tuyas. Después léele tu hook a tu compañero. Si no te dice 'ese soy yo' o 'conozco a alguien así,' reescribe la P3.\"",
+  "activity": "Individual 5 min, en parejas 2 min.",
+  "workbook": "El motor p.4",
+  "blockTitle": "Tu cliente y los anuncios"
+ },
+ {
+  "id": "D2-41",
+  "onScreen": "Mismo presupuesto. Otra máquina.",
+  "visual": "2 embudos: el de la izquierda botándose por los hoyos, el de la derecha sellado con un celular abajo.",
+  "notes": "Cuenta la historia de la página 5 en tus propias palabras: un agente le daba boost a los posts y corría un formulario gratis de valor de la casa, conseguía leads y ni un solo cliente. 6 meses después, mismo presupuesto, 3 campañas, 1 avatar, 1 promesa, una llamada en 5 minutos, y clientes.",
+  "activity": "",
+  "workbook": "El motor p.5",
+  "blockTitle": "Tu cliente y los anuncios"
+ },
+ {
+  "id": "D2-42",
+  "onScreen": "Frío · Tibio · Retarget",
+  "visual": "3 íconos de termómetro, de azul a anaranjado a rojo.",
+  "notes": "\"Frío gana la atención de cualquiera en tu área, y Meta se acuerda de quién lo vio. Tibio convierte a los que vieron en leads. Retarget agenda la llamada con la gente que interactuó pero no ha agendado. La mayor parte del presupuesto va a Tibio. El día 7, mueve casi todo al anuncio con la cita agendada más barata.\" Todo está en la página 5.",
+  "activity": "",
+  "workbook": "El motor p.5",
+  "blockTitle": "Tu cliente y los anuncios"
+ },
+ {
+  "id": "D2-43",
+  "onScreen": "Página 6. 3 líneas rompen las reglas. Arréglalas. Las mesas compiten. 6 minutos.",
+  "visual": "3 líneas de anuncio con bandera roja y un cronómetro.",
+  "notes": "\"Los anuncios de vivienda solo pueden segmentar por ubicación. Tus palabras hacen la segmentación: nombra la situación y el lugar, y después promete una sola cosa. Cada mesa reescribe las 3 líneas de la página 6. La primera mesa que se pare con 3 versiones limpias se las lee al salón. El salón busca cualquier palabra que describa quién debería vivir ahí.\" Después las parejas intercambian y buscan en sus propias líneas.",
+  "activity": "Mesas 6 min, la mesa ganadora se para y lee 2 min, las parejas intercambian 2 min.",
+  "workbook": "El motor p.6",
+  "blockTitle": "Tu cliente y los anuncios"
+ },
+ {
+  "id": "D2-44",
+  "onScreen": "Léelo como si Fair Housing estuviera escuchando.",
+  "visual": "Una persona en traje con una tablilla, amigable.",
+  "notes": "\"En voz alta, una línea, a tu compañero, como si hubiera un oficial en el salón. Si alguna palabra te hace dudar, se va.\" Transición: \"Ahora: qué pasa en el segundo en que alguien comenta.\"",
+  "activity": "En parejas, 1 min.",
+  "workbook": "El motor p.6 (verifícalo)",
+  "blockTitle": "Tu cliente y los anuncios"
+ },
+ {
+  "id": "D2-45",
+  "onScreen": "Contesta a las 2 AM. Tú llamas a las 8.",
+  "visual": "Un celular en la mesita de noche prendiéndose con una notificación de DM, el reloj marca 2:07.",
+  "notes": "\"ManyChat está pendiente a la palabra, envía la guía y le pasa el lead a Lofty. Lo configuras una vez. Pero eso no cuenta como contacto. Tus primeros 7 días empiezan cuando TÚ llamas.\"",
+  "activity": "",
+  "workbook": "El motor p.7",
+  "blockTitle": "Captura y el marcador"
+ },
+ {
+  "id": "D2-46",
+  "onScreen": "Palabra → Botón → Guía → Lofty → Tú",
+  "visual": "5 íconos en fila que terminan en una persona con un celular, en verde.",
+  "notes": "\"La palabra es exactamente igual a la del caption. El primer DM siempre tiene un botón. Corto. Pruébalo desde otra cuenta antes de que el anuncio salga en vivo.\" Los detalles están en la página 7.",
+  "activity": "",
+  "workbook": "El motor p.7",
+  "blockTitle": "Captura y el marcador"
+ },
+ {
+  "id": "D2-47",
+  "onScreen": "Página 8. Tu palabra. Tu primer DM. Tu pregunta de 48 horas. 4 minutos.",
+  "visual": "Una pantalla de DM con espacios en blanco.",
+  "notes": "\"Escribe tu palabra para comentar, lo que promete la guía, el primer DM y la pregunta de las 48 horas. Anuncios para sellers: el imán es la lista de cotejo para preparar la casa tú mismo. Dásela sin pedir nada a cambio.\" Lo de la comisión, por escrito, antes de que firmen.",
+  "activity": "Individual, 4 min.",
+  "workbook": "El motor p.8",
+  "blockTitle": "Captura y el marcador"
+ },
+ {
+  "id": "D2-48",
+  "onScreen": "Comenta su palabra. Mide la respuesta.",
+  "visual": "Un cronómetro al lado de una burbuja de DM.",
+  "notes": "\"Si el ManyChat de tu compañero está activo, comenta su palabra en su post y mide el tiempo. Si no, prueba en papel: tú comentas y él lee su primer DM en voz alta. ¿Es una línea y un botón?\"",
+  "activity": "En parejas, 3 min.",
+  "workbook": "El motor p.8 (verifícalo)",
+  "blockTitle": "Captura y el marcador"
+ },
+ {
+  "id": "D2-49",
+  "onScreen": "Cuenta sillas, no clics.",
+  "visual": "2 sillas en una mesa, una persona sentada, frente a un montón de íconos de clic.",
+  "notes": "\"Los leads se sienten bien. Las citas que se dan son el marcador. Cada lunes llenas una columna en la página 9, y el costo de cada cita realizada te dice qué arreglar.\" Enseña las 4 cajas de \"bajo\" al final de la página 9.",
+  "activity": "",
+  "workbook": "El motor p.9",
+  "blockTitle": "Captura y el marcador"
+ },
+ {
+  "id": "D2-50",
+  "onScreen": "Hook · Palabra · Rapidez · Confirmar",
+  "visual": "Las 4 palabras en las 4 esquinas de la pantalla, con letreros iguales en las 4 esquinas del salón.",
+  "notes": "Antes de la sesión, pega letreros en las 4 esquinas. Lee escenarios inventados; todos caminan a la esquina con la solución: \"Muchas vistas, casi ningún comentario.\" (Hook.) \"Muchos comentarios, pocos leads llegan a Lofty.\" (Palabra y primer DM.) \"Los leads llegan, pero a la mitad los llamaron al otro día.\" (Rapidez.) \"Citas agendadas, pero la mitad no llega.\" (Texto de confirmación y llamada el día antes.) Haz 4 o 5 escenarios. Pídele a una persona por esquina que explique por qué.",
+  "activity": "Todo el salón, caminando, 5 min.",
+  "workbook": "El motor p.9",
+  "blockTitle": "Captura y el marcador"
+ },
+ {
+  "id": "D2-51",
+  "onScreen": "En vivo el ____. Tu compañero lee el número los lunes.",
+  "visual": "Un calendario con una fecha en círculo, un \"¡YA!\" en verde.",
+  "notes": "\"Escribe la fecha en que tu máquina sale en vivo. Tu compañero lee tu costo por cita realizada todos los lunes durante el primer mes.\" Después: \"Si no has grabado tu hook, grábalo antes de que termine el día. Tu compañero te aguanta el celular.\"",
+  "activity": "En parejas, 3 min.",
+  "workbook": "El motor p.2 y p.9 (verifícalo)",
+  "blockTitle": "Captura y el marcador"
+ },
+ {
+  "id": "D2-53",
+  "onScreen": "¿Qué necesita de verdad un buyer de ti?",
+  "visual": "Un celular lleno de corazones de listings guardados, docenas.",
+  "notes": "(Si vas a enseñar videos de hooks, pon 3, 2 min en total, y después esto.) \"Díganlo en voz alta.\" Toma respuestas. \"La mayoría de ustedes dijo casas. Tienen Zillow. Tienen más casas de las que pueden ver. Lo que no tienen es un plan.\"",
+  "activity": "Respuestas en voz alta.",
+  "workbook": "Compradores p.1, Portada de sección 05",
+  "blockTitle": "El camino del buyer y la primera llamada"
+ },
+ {
+  "id": "D2-54",
+  "onScreen": "45",
+  "visual": "El número 45 enorme, un ícono de llave dentro del 5.",
+  "notes": "\"Del primer clic a las llaves en 45 días. Los mismos pasos, con cada buyer, cada vez.\"",
+  "activity": "",
+  "workbook": "Compradores p.1",
+  "blockTitle": "El camino del buyer y la primera llamada"
+ },
+ {
+  "id": "D2-55",
+  "onScreen": "8 pasos. 1 regla de la casa.",
+  "visual": "8 puntitos numerados en un camino, un ícono de candado entre el punto 4 y el punto 5.",
+  "notes": "\"Cada paso tiene una meta. No empiezas el próximo hasta que termines ese. Y esta es la regla de la casa para todo agente de reThought: no hay showings antes de la reunión Zero to 45 y un acuerdo firmado.\" Pausa. \"Lo sé. Algunos de ustedes ya están pensando 'pero mis buyers...' Acuérdense de su tarjeta sellada.\" Da la razón de la regla en una oración antes de que alguien proteste.",
+  "activity": "",
+  "workbook": "Compradores p.1",
+  "blockTitle": "El camino del buyer y la primera llamada"
+ },
+ {
+  "id": "D2-57",
+  "onScreen": "Ubicación · Precio · Motivación · Agente · Hipoteca · Cita",
+  "visual": "6 piedras para cruzar un río.",
+  "notes": "\"Antes de marcar, 60 segundos: qué los trajo, si tienen una alerta activa, si tienen casa aquí. Después, 6 pasos, el mismo orden, en cada llamada. Cada respuesta que das termina en una pregunta. Repite sus palabras. Nada de 'cómo estás.' Y la motivación, si son dueños o rentan, nunca te la saltas: es el listing que se te puede escapar.\"",
+  "activity": "",
+  "workbook": "Compradores p.1 a 3",
+  "blockTitle": "El camino del buyer y la primera llamada"
+ },
+ {
+  "id": "D2-58",
+  "onScreen": "En vivo: la primera llamada.",
+  "visual": "Un celular con la pantalla de llamada en verde, \"Maria · lead de anuncio.\"",
+  "notes": "El salón escoge 2 voluntarios. Uno hace de Maria: renta, el contrato se le vence en 5 meses, vio casas en un open house el fin de semana pasado, necesita ayuda con el financiamiento. El otro corre los 6 pasos de la página 2 de principio a fin en unos 3 minutos. El trabajo del salón: contar cuántas veces el agente termina con una pregunta. Repaso: el número, y lo que notaron de la recomendación.",
+  "activity": "2 voluntarios escogidos por el salón, 3 min; repaso 2 min.",
+  "workbook": "Compradores p.2 a 3",
+  "blockTitle": "El camino del buyer y la primera llamada"
+ },
+ {
+  "id": "D2-59",
+  "onScreen": "Ayúdalos. No los examines.",
+  "visual": "Izquierda: el bolígrafo rojo de una maestra. Derecha: una mano abierta.",
+  "notes": "\"'¿Ya tienes tu pre-approval?' suena como un examen que se pueden colgar. '¿Te gustaría ayuda con tus opciones de financiamiento?' suena como un amigo. Y si firmaron con otro agente, lo respetas. Deja tu nombre y tu número, y ya.\"",
+  "activity": "",
+  "workbook": "Compradores p.3",
+  "blockTitle": "El camino del buyer y la primera llamada"
+ },
+ {
+  "id": "D2-60",
+  "onScreen": "Corre la llamada. Los 6 pasos. 5 minutos cada uno.",
+  "visual": "6 puntitos que se prenden uno a uno. Timer 5:00.",
+  "notes": "\"El compañero A es el agente, B es el buyer. Buyer, inventa una situación: dueño o renta, en cuánto tiempo quiere comprar, si ha visto casas. El agente corre los 6 pasos con las páginas 2 y 3 abiertas. Después cambian.\" Camina por el salón y escucha por el \"cómo estás\" y por cualquiera que se salte la motivación.",
+  "activity": "En parejas, 5 min cada uno, 1 min para cambiar.",
+  "workbook": "Compradores p.2 a 3",
+  "blockTitle": "El camino del buyer y la primera llamada"
+ },
+ {
+  "id": "D2-61",
+  "onScreen": "Recomienda. No pidas.",
+  "visual": "Una persona calmada y segura hablando, fondo suave.",
+  "notes": "\"La cita es una recomendación, no una petición. Dilo como un doctor, no como si estuvieras pidiendo un favor. Todos, en inglés: 'Based on what you told me, here's what I recommend.' Ahora en español: 'Basado en lo que me dijiste, esto es lo que te recomiendo.'\" El salón dice las 2 líneas a la vez. Después, una vez a tu compañero, con voz firme, con 2 horarios.",
+  "activity": "Todo el salón en coro, después en parejas, 2 min.",
+  "workbook": "Compradores p.3 (dilo)",
+  "blockTitle": "El camino del buyer y la primera llamada"
+ },
+ {
+  "id": "D2-62",
+  "onScreen": "'Mándame información y ya.'",
+  "visual": "Las palabras en una burbuja de diálogo, grandes, en un celular.",
+  "notes": "\"Tu buyer te lo acaba de decir. ¿Qué es lo que normalmente contestas?\" Toma 2 respuestas honestas (\"Claro, ¿cuál es tu email?\"). \"¿Y después qué pasa?\" (Nada.)",
+  "activity": "Respuestas en voz alta.",
+  "workbook": "Compradores p.4",
+  "blockTitle": "Excusas, agendar y a practicar"
+ },
+ {
+  "id": "D2-63",
+  "onScreen": "Dale la razón · Pregunta · 2 horarios",
+  "visual": "3 íconos: una cabeza que asiente, un signo de interrogación, un calendario con 2 espacios.",
+  "notes": "\"Los buyers te frenan de 4 maneras. Nunca discutas, nunca cuelgues con las manos vacías. Dales la razón, haz una pregunta y después ofrece 2 horarios.\" Las 4 respuestas están en la página 4.",
+  "activity": "",
+  "workbook": "Compradores p.4",
+  "blockTitle": "Excusas, agendar y a practicar"
+ },
+ {
+  "id": "D2-64",
+  "onScreen": "De pie. Tu compañero tira excusas. Tú contestas. Rápido.",
+  "visual": "Una raqueta y una bola de ping-pong.",
+  "notes": "\"Todo el mundo de pie. El compañero A tira las 4 excusas en cualquier orden, tan rápido como quiera. El compañero B contesta cada una: dale la razón, pregunta, 2 horarios. 90 segundos, y cambian.\"",
+  "activity": "En parejas, de pie, 90 segundos cada uno.",
+  "workbook": "Compradores p.4",
+  "blockTitle": "Excusas, agendar y a practicar"
+ },
+ {
+  "id": "D2-65",
+  "onScreen": "Dijeron que sí. Sigue la conversación.",
+  "visual": "Un celular con el contador de la llamada todavía corriendo, una marca de cotejo verde.",
+  "notes": "\"Agendado no es terminado. 8 preguntas más, y cada una tiene su razón: qué tan calientes están, las primeras casas para ver, que no llamen a otros agentes, que todos los que deciden estén en la reunión, no perder buyers, una respuesta como compromiso, la cita de listing para los que son dueños, y detectar ahora al que no va a llegar.\" Señala la página 4; la van a usar en el role play.",
+  "activity": "",
+  "workbook": "Compradores p.4",
+  "blockTitle": "Excusas, agendar y a practicar"
+ },
+ {
+  "id": "D2-66",
+  "onScreen": "A practicar. Agente · Buyer · Evaluador. 9 minutos por ronda.",
+  "visual": "3 sillas, 2 espalda con espalda, la tercera mirando a las dos. Timer 9:00, se reinicia cada ronda.",
+  "notes": "Junta las parejas en grupos de 3. Usa las tarjetas de buyer del apéndice. Cada ronda: 1 minuto para que el buyer lea la tarjeta en silencio, 6 minutos para la llamada (Lecciones 1 y 2, en orden, con el timer del celular prendido), 2 minutos para evaluar: total, datos escondidos encontrados, una cosa que funcionó, un arreglo por número de línea. Nada de coaching durante la llamada. Que roten de silla cada ronda, con tarjeta nueva. Camina y escucha; anuncia \"quedan 2 minutos\" en cada ronda. Meta: 14 de 20 y todos los datos escondidos encontrados. Antes del retiro, confirma que las tarjetas de buyer están impresas y en el apéndice; si no, ten 3 listas por mesa.",
+  "activity": "Grupos de 3, 3 rondas de 9 min.",
+  "workbook": "Compradores p.5, Apéndice (tarjetas de buyer)",
+  "blockTitle": "Excusas, agendar y a practicar"
+ },
+ {
+  "id": "D2-67",
+  "onScreen": "15 minutos al día. Tu total va en el reporte del lunes.",
+  "visual": "Un celular con un texto: \"Puntuación del viernes: 16.\"",
+  "notes": "\"Levanten la mano si su tercera ronda fue mejor que la primera.\" La mayoría la va a levantar. \"Eso son 18 minutos de práctica. Imagínate 30 días. Después del retiro: 15 minutos al día con tu compañero, y tu total va en tu reporte de planificación del lunes.\"",
+  "activity": "Conteo de manos.",
+  "workbook": "Compradores p.5 (verifícalo)",
+  "blockTitle": "Excusas, agendar y a practicar"
+ },
+ {
+  "id": "D2-68",
+  "onScreen": "¿Qué es lo que más miedo le da a tu buyer?",
+  "visual": "Un buyer en la mesa de la cocina, con la cabeza entre las manos, papeles regados.",
+  "notes": "\"Dile a tu compañero los miedos que más escuchas. 1 minuto.\" Después recoge 5 en un rotafolio. \"Pagar de más. Perderse casas. El papeleo. Poder pagarla. Que algo salga mal. Que el último agente desaparezca. Cada uno de esos está en la página 6, con lo que les enseñas.\"",
+  "activity": "En parejas 1 min, respuestas del salón en voz alta.",
+  "workbook": "Compradores p.6",
+  "blockTitle": "La reunión Zero to 45 y el acuerdo"
+ },
+ {
+  "id": "D2-69",
+  "onScreen": "1 hora. Se van con 4 cosas.",
+  "visual": "Un reloj dividido en 6 pedazos de colores, y 4 íconos al lado: un celular (llamada con el lender), una barra de búsqueda, un calendario, una firma.",
+  "notes": "\"Primero diagnostica, después recorre el mapa. Antes de que se vayan: llamada con el lender agendada, búsqueda activa en su celular, primer tour en el calendario, acuerdo firmado.\" El tiempo de cada parte de la agenda está en la página 6. Fair Housing: pregunta por la casa y el viaje al trabajo, nunca por quién va a vivir ahí.",
+  "activity": "",
+  "workbook": "Compradores p.6",
+  "blockTitle": "La reunión Zero to 45 y el acuerdo"
+ },
+ {
+  "id": "D2-70",
+  "onScreen": "Yo digo el miedo. Tú enseñas la prueba.",
+  "visual": "2 columnas: una cara preocupada, una marca de cotejo verde.",
+  "notes": "Lee un miedo: \"Tenemos miedo de pagar de más.\" Las parejas tienen 10 segundos para ponerse de acuerdo en cuál es el ÚNICO beneficio que lo contesta, y decírselo en una oración el uno al otro. Haz 5 miedos. \"No enumeres 12 beneficios. Contesta el miedo que te dijeron.\"",
+  "activity": "En parejas, ronda rápida, 3 min.",
+  "workbook": "Compradores p.6",
+  "blockTitle": "La reunión Zero to 45 y el acuerdo"
+ },
+ {
+  "id": "D2-71",
+  "onScreen": "90 segundos.",
+  "visual": "Un cronómetro, un papel firmado al lado.",
+  "notes": "\"Eso es lo que toma el acuerdo cuando lo explicas bien. 4 partes, palabras sencillas, señalando el formulario.\"",
+  "activity": "",
+  "workbook": "Compradores p.7",
+  "blockTitle": "La reunión Zero to 45 y el acuerdo"
+ },
+ {
+  "id": "D2-72",
+  "onScreen": "Página 7. Tu estado. Tu formulario.",
+  "visual": "Una silueta de Florida.",
+  "notes": "Recorre la columna de Florida: transaction broker por defecto, el momento de la divulgación. La comisión es un número claro, negociable, nunca \"lo que pague el seller.\" Sube la copia firmada a Lofty el mismo día. Antes del retiro, confirma con tu equipo de cumplimiento los nombres y las versiones actuales de los formularios.",
+  "activity": "",
+  "workbook": "Compradores p.7",
+  "blockTitle": "La reunión Zero to 45 y el acuerdo"
+ },
+ {
+  "id": "D2-73",
+  "onScreen": "En vivo: 90 segundos. Tómale el tiempo.",
+  "visual": "Un cronómetro grande contando hacia arriba.",
+  "notes": "El salón escoge un voluntario. Dale un formulario real de acuerdo de buyer de Florida; otra persona le toma el tiempo. Recorre las 4 partes de la página 7, señalando cada sección mientras la dice. Después otro voluntario le tira una pregunta de la página 8; la contesta en un solo respiro y vuelve al formulario. Repaso: qué estuvo claro, qué cortar.",
+  "activity": "El salón escoge un voluntario y le toma el tiempo. El salón le da consejos.",
+  "workbook": "Compradores p.7 a 8",
+  "blockTitle": "La reunión Zero to 45 y el acuerdo"
+ },
+ {
+  "id": "D2-74",
+  "onScreen": "Página 8. 90 segundos, después 3 preguntas. Cambien.",
+  "visual": "Un formulario con un bolígrafo, una burbuja de diálogo. Timer 5:00, se reinicia.",
+  "notes": "\"El agente escribe su versión de 90 segundos al final de la página 8 (2 minutos). Después: el agente la presenta, el compañero le toma el tiempo y le tira 3 preguntas cualquiera de la página. Dale la razón, contesta en un solo respiro, vuelve al formulario, nunca discutas por el papel. Cambien.\" Ronda en español si hay tiempo: \"Antes de ver casas...\" de la página 7.",
+  "activity": "Individual 2 min, en parejas 5 min cada uno.",
+  "workbook": "Compradores p.8",
+  "blockTitle": "La reunión Zero to 45 y el acuerdo"
+ },
+ {
+  "id": "D2-75",
+  "onScreen": "Grábalo ahora. Escúchalo.",
+  "visual": "Ícono de nota de voz.",
+  "notes": "\"Graba tus 90 segundos ahora mismo en tu celular, bajito, y escúchalo una vez. ¿Dónde leíste en vez de señalar?\" Pregunta: \"¿Cuál es una pregunta de la página 8 que te ha dado miedo? Dile tu respuesta a tu compañero ahora.\" Transición al receso.",
+  "activity": "En parejas, 3 min.",
+  "workbook": "Compradores p.8 (verifícalo)",
+  "blockTitle": "La reunión Zero to 45 y el acuerdo"
+ },
+ {
+  "id": "D2-77",
+  "onScreen": "Tu buyer que más se tardó, ¿cuántas casas vio?",
+  "visual": "El odómetro de un carro dando vueltas.",
+  "notes": "\"Manos arriba: ¿10? ¿20? ¿30 o más?\" Ríete con el que tenga el récord. \"Más casas hacen la decisión más difícil, no mejor.\"",
+  "activity": "Encuesta a mano alzada.",
+  "workbook": "Compradores p.9",
+  "blockTitle": "Showings, de la oferta a las llaves"
+ },
+ {
+  "id": "D2-78",
+  "onScreen": "Quédate con la mejor. Corta el resto.",
+  "visual": "Una mano aguantando una sola llave, otras llaves borrosas en una mesa detrás.",
+  "notes": "\"Dales las instrucciones en la primera puerta. Después de cada casa, las mismas 5 preguntas, incluyendo 'qué no te gustó,' aunque les encante. Después: ¿mejor o peor que la que nos estamos quedando? Solo una se queda.\" Las señales de que están listos están en la página 9: contéstalas enseguida.",
+  "activity": "",
+  "workbook": "Compradores p.9",
+  "blockTitle": "Showings, de la oferta a las llaves"
+ },
+ {
+  "id": "D2-79",
+  "onScreen": "Resume el tour. En menos de 30 segundos. ¡Ya!",
+  "visual": "Una burbuja de texto con un timer.",
+  "notes": "\"El compañero A le cuenta a B lo que pasó en un tour inventado de 4 casas. B da el resumen: la que se queda hoy, cuál se cae y por qué, la actualización de la búsqueda, la hora del próximo tour. En menos de 30 segundos. Cambien.\" Recuerda: lo que no les gusta reduce la búsqueda; nunca escribas comentarios sobre quién vive en un área.",
+  "activity": "En parejas, 2 min cada uno.",
+  "workbook": "Compradores p.10",
+  "blockTitle": "Showings, de la oferta a las llaves"
+ },
+ {
+  "id": "D2-80",
+  "onScreen": "Precio · Certeza · Facilidad · Rapidez",
+  "visual": "4 palancas en un panel de control, todas en verde.",
+  "notes": "\"Gana con algo más que el precio. Llama primero al listing agent. Las 6 preguntas están en la página 11. La mejor: 'Además del precio, ¿qué es lo que más le importa a tu seller?'\" Si hacen una contraoferta: contesta en horas, no al otro día. Nada de cartas personales ni fotos a los sellers.",
+  "activity": "",
+  "workbook": "Compradores p.11",
+  "blockTitle": "Showings, de la oferta a las llaves"
+ }
+]
