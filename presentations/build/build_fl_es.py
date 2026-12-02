@@ -40,6 +40,48 @@ for s in bd.SLIDES:
     if s['workbook'].lower() in ('ninguno', 'ninguna', 'nada'):
         s['workbook'] = 'none'
 
+# ---------------------------------------------------------------- lesson-to-lesson transitions
+# Appended to the last slide of a lesson that had no handoff to the next one.
+TRANSITION = {
+    'D1-05': 'Transición: "Y vamos a empezar justo por ahí, por la cabeza. Por esa frase que todos hemos dicho alguna vez."',
+    'D1-37': 'Transición: "Ya tienes el número y sabes por quién lo haces. Pero un número sin calendario es un deseo. Vamos a ver tu semana."',
+    'D1-64': 'Transición: "Ya sabes lo que representas. Ahora, cuando alguien te busca en Google o en Instagram antes de llamarte, ¿eso es lo que encuentra? Vamos a tu vitrina."',
+    'D1-110': 'Transición: "Antes de irnos, vamos a cerrar el día juntos."',
+    'D2-03': 'Transición: "Empezamos por la primera: la atención. Si nadie te ve, nada de lo demás pasa."',
+    'D2-36': 'Transición: "La máquina está lista. Pero un anuncio le habla a una sola persona. Vamos a conocer a esa persona."',
+    'D2-51': 'Transición al almuerzo: "Almuerzo. Cuando volvamos, el lead ya contestó. Vamos a ver qué necesita un buyer de ti, desde la primera llamada hasta las llaves."',
+    'D2-61': 'Transición: "Eso es cuando todo sale bien. Ahora vamos a practicar lo que te dicen cuando no quieren agendar."',
+    'D2-67': 'Transición: "Ya tienes la cita. Ahora, ¿qué pasa cuando el buyer se sienta contigo? La reunión Zero to 45."',
+    'D2-92': 'Transición: "Ya conseguiste la cita con el seller. Ahora: qué dices en la llamada, cómo te preparas y qué pasa en la mesa."',
+    'D2-101': 'Transición: "Basta de escuchar. Vamos a hacerlo en vivo, en grupos de 3."',
+    'D2-106': 'Transición: "Firmaste el listing. Ahora arranca el reloj: lo que haces en las primeras 48 horas."',
+    'D2-110': 'Transición: "Ese es todo el sistema. Ahora lo ponemos en una sola página, para que sepas dónde mirar cuando algo se pegue."',
+    'D2-116': 'Transición: "Queda una cosa. Ayer, bien temprano, escribiste algo y lo sellaste."',
+}
+REPLACE_TRANSITION = {
+    'D2-75': ('Transición al receso.', 'Transición: "Break. Cuando volvamos, salimos a la calle: showings, ofertas y llaves."'),
+}
+# Said first on the slide right after a break or lunch.
+WELCOME_BACK = {
+    'D1-29': 'Al regresar del break: "Bienvenidos de vuelta. Antes del break miramos atrás con números. Ahora miramos para adelante."',
+    'D1-46': 'Al regresar del almuerzo: "Bienvenidos de vuelta. Ya tienes el número y tu semana. Esta tarde hablamos de la persona que lo alcanza."',
+    'D1-74': 'Al regresar del break: "Bienvenidos de vuelta. Tu vitrina ya está en orden. Ahora: qué publicas."',
+    'D2-32': 'Al regresar del break: "Bienvenidos de vuelta. Lo orgánico trae a la gente que ya te conoce. El motor trae a la que no."',
+    'D2-53': 'Al regresar del almuerzo: "Bienvenidos de vuelta. Pregunta rápida para despertar el salón."',
+    'D2-77': 'Al regresar del break: "Bienvenidos de vuelta. A la calle."',
+}
+for sid, line in TRANSITION.items():
+    assert 'Transición' not in ES[sid]['notes'] and 'Puente' not in ES[sid]['notes'], sid
+    ES[sid]['notes'] = ES[sid]['notes'].rstrip() + '\n\n' + line
+for sid, (old, new) in REPLACE_TRANSITION.items():
+    assert old in ES[sid]['notes'], sid
+    ES[sid]['notes'] = ES[sid]['notes'].replace(old, new)
+for sid, line in WELCOME_BACK.items():
+    ES[sid]['notes'] = line + '\n\n' + ES[sid]['notes']
+for s in bd.SLIDES:
+    if s['id'] in ES:
+        s['notes'] = bd.clean(ES[s['id']]['notes'])
+
 VARIANT = {
     'ladder ping-pong': 'Ping-pong en escalera', 'movement': 'Muévete', 'movement: dot vote': 'Muévete: voto con puntos',
     'movement: four corners': 'Muévete: cuatro esquinas', 'movement: gallery walk': 'Muévete: galería',
@@ -300,16 +342,17 @@ COVER_FL = re.sub(r'<h1 class="reveal d1">.*?</h1>', f'<h1 class="reveal d1">Con
 COVER_FL = re.sub(r'<[^<>]*>[^<>]*Milwaukee · Nov 19 to 20, 2026[^<>]*</[^<>]*>', '', COVER_FL, count=1)
 COVER_FL = COVER_FL.replace('Florida · Dec 3 to 4, 2026', 'Florida · 3 y 4 de diciembre, 2026')
 COVER_FL = re.sub(r'data-notes=".*?"', 'data-notes="' + attr(
-    '> Entra con la portada arriba.\n\nBuenos días, familia. Bienvenidos. Estos dos días no te voy a dar una conferencia. '
-    'Vas a escribir, hablar, practicar y salir con un plan que construiste con tus propias manos.') + '"', COVER_FL, count=1, flags=re.S)
+    '> Portada arriba mientras la gente entra y se sienta.\n\n'
+    'No saludes todavía. Cuando el salón esté listo, haz clic: el saludo va en la próxima.') + '"', COVER_FL, count=1, flags=re.S)
 
 
 def cover2():
     c = COVER_FL.replace('data-slide-id="d1-cover"', 'data-slide-id="d2-cover"')
     c = c.replace('Retiro de Agentes · Plan 2027 · Día 1', 'Retiro de Agentes · Plan 2027 · Día 2')
     c = re.sub(r'data-notes=".*?"', 'data-notes="' + attr(
-        '> Entra con la portada arriba.\n\nDía 2. Ayer abrimos la mente y pusimos la meta. Hoy construimos la máquina: '
-        'redes sociales, el motor, buyers, listings. Libros abiertos.') + '"', c, count=1, flags=re.S)
+        '> Portada arriba mientras la gente entra y se sienta.\n\n'
+        'No saludes todavía. Cuando el salón esté listo, haz clic: el saludo va en la próxima. '
+        'Hoy el plan es: redes sociales, el motor, buyers, listings. Que tengan los libros abiertos.') + '"', c, count=1, flags=re.S)
     c = re.sub(r'<h1 class="reveal d1">.*?</h1>', f'<h1 class="reveal d1">De saber<br>a {hl("hacer.")}</h1>', c, count=1, flags=re.S)
     c = re.sub(r'<p class="lead reveal d2">.*?</p>', '<p class="lead reveal d2">Redes sociales. El motor. Buyers. Listings.</p>', c, count=1)
     return '<!-- D2 cover -->\n' + c + '\n'
